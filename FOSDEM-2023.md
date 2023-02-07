@@ -6,4 +6,4 @@ Dans un Wiki, la gestion des droits est assez souple, et tout le monde peut tout
 
 # Liste
 
-- [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire)
+- [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire#fosdem-2023)
