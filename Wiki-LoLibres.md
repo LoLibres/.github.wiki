@@ -1,4 +1,4 @@
-# Wiki LoLibres
+# Wiki
 
 Bienvenue sur le Wiki de l'ARE LoLibres. Les pages y sont rédigées en [Markdown](https://fr.wikipedia.org/wiki/Markdown), le plus populaire des langages de balisage léger (_lightweight markup language_).
 
