@@ -1,13 +1,12 @@
 -- Draft status
 
 <sub> FOSDEM 2023 </sub>
-# Building a scalable OSS Based Business
+# Construire une entreprise évolutive basée sur OSS
+<sub>Building a scalable OSS Based Business</sub>
 
+Les entreprises developpant des logiciel open source sont très différentes des business régulier car les utilisateurs sont déjà existants. L'objectif est de permettre l'utilisation en production d'un outil viable tout en créant un besoin qui va au dela du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
 
-
-Le business open source est différent d'un business régulier car les utilisateurs sont déjà existants. L'objectif est de permettre l'utilisation en production d'un outil viable tout en créant un besoin qui va au dela du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
-
-## Business Model
+## Business Models
 #### Open core
 -> sell enterprise license/ integration. Disrupted by the cloud.
 #### Saas / cloud
