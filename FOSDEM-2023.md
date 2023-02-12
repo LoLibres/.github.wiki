@@ -7,4 +7,4 @@ Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut 
 # Liste
 
 - [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire#fosdem-2023)
-- [jonker](https://github.com/LoLibres/.github/wiki/jonker1)
+- [jonker1](https://github.com/LoLibres/.github/wiki/jonker1)
