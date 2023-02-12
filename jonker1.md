@@ -4,7 +4,7 @@
 # Construire une entreprise évolutive basée sur OSS
 
 ## Lien vers la conférence 
-[Building a scalable OSS Based Business] (https://fosdem.org/2023/schedule/event/business_guidebook/)
+[Building a scalable OSS Based Business](https://fosdem.org/2023/schedule/event/business_guidebook/)
 
 ## Conférencier
 [Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf] (https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
