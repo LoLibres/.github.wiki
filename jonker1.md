@@ -1,8 +1,7 @@
 -- Draft status
 
-![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
-
 # Construire une entreprise évolutive basée sur OSS
+![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
 
 ## Lien vers la conférence 
 [Building a scalable OSS Based Business](https://fosdem.org/2023/schedule/event/business_guidebook/)
