@@ -60,3 +60,6 @@ User to customer ratio
 
 Careful with metrics
 - stars can be bought- bots can download
+
+# Liste 
+https://github.com/LoLibres/.github/wiki/FOSDEM-2023#consignes
