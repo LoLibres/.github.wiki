@@ -2,26 +2,29 @@
 
 <sub> FOSDEM 2023 </sub>
 # Construire une entreprise évolutive basée sur OSS
-<sub>Building a scalable OSS Based Business</sub>
 
-Les entreprises developpant des logiciel open source sont très différentes des business régulier car les utilisateurs sont déjà existants. L'objectif est de permettre l'utilisation en production d'un outil viable tout en créant un besoin qui va au dela du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
+## Lien vers la conférence 
+[Building a scalable OSS Based Business] (https://fosdem.org/2023/schedule/event/business_guidebook/)
+
+## Conférencier
+[Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf] (https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
+
+## Résumé
+Les projets developpant des applications open source sont très différentes des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au dela du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
 
 ## Business Models
 #### Open core
--> sell enterprise license/ integration. Disrupted by the cloud.
+-> L'open core consiste à fournir une application gratuite à intégrer au sein du système IT d'une entreprise. Les fonctionnalités suuplémentaires dédiées aux clients les plus avancés seront payantes. Le cloud a actuellement tendance a entravé ce type de business model (licences GPL / Enterprise).
 #### Saas / cloud
--> upgrade in saas/ stickiness in open source. Is this still open source ?
+-> L'application est disponible en téléchargement mais les clients peuvent basculer en mode saas avec externalisation de la gestion de l'infrastructure. 
 #### Services
--> support and consulting. Bounded by people.
-Easiest way to start.
+-> Il s'agit ici de vendre des resources dédiées au support ou au deployment de l'application. C'est le moyen le plus simple afin de lancer un projet mais cette source de revenue est limitée par les resources disponibles.
 
 ## Conversion des clients
-How to convert users
-Amount the download, few will use in production and even fewer will buy.
+Comme nous le mentionons, la bascule des clients en mode payant est la clé d'un projet open source.
+De nombreux utilisateurs vont télécharger l'application pour la déployer et la tester, certains d'entre eux continueront l'utilisation en production et peu basculeront en mode payant.
 
-Differences with regular business. People will download deploy and test.
-
-They are used to it and need more options -> pay.
+Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires qui seront payant.
 
 Communications by evangelists, puis propagation.
 
