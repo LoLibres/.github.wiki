@@ -18,7 +18,7 @@
 
 Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au delà du modèle gratuit et pour lequel l'utilisateur sera prêt à payer. Le succès d'un projet open source est différent d'un succès commercial. L'utilisation en masse de l'outil n'est pas suffisant, il faut convertir les utilisateurs en clients. 
 
-> quote
+> **If that car was open source, you can set the price of the car but someone can simply take thecar home and not pay you or anyone.**
 
 ### Business Models
 
