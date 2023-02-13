@@ -14,17 +14,17 @@ Les projets developpant des applications open source sont très différents des 
 
 ## Business Models
 #### Open core
--> L'open core consiste à fournir une application gratuite à intégrer au sein du système IT d'une entreprise. Les fonctionnalités suuplémentaires dédiées aux clients les plus avancés seront payantes. Le cloud a actuellement tendance a entravé ce type de business model (licences GPL / Enterprise).
+-> L'open core consiste à fournir une application gratuite à intégrer au sein du système IT d'une entreprise. Les fonctionnalités suplémentaires dédiées aux clients les plus avancés sont alors payantes. Le cloud a actuellement tendance a entravé ce type de business model (licences GPL / Enterprise).
 #### Saas / cloud
 -> L'application est disponible en téléchargement mais les clients peuvent basculer en mode saas avec externalisation de la gestion de l'infrastructure. 
 #### Services
 -> Il s'agit ici de vendre des resources dédiées au support ou au deployment de l'application. C'est le moyen le plus simple afin de lancer un projet mais cette source de revenue est limitée par les resources disponibles.
 
 ## Conversion des clients
-Comme nous le mentionons, la bascule des clients en mode payant est la clé d'un projet open source.
+Comme nous le mentionions, la bascule des clients en mode payant est la clé d'un projet open source.
 De nombreux utilisateurs vont télécharger l'application pour la déployer et la tester, certains d'entre eux continueront l'utilisation en production et peu basculeront en mode payant.
 
-Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires qui seront payant.
+Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires avec suffisamment de valeur ajoutée pour inciter l'utilisateur à devenir client.
 
 Communications by evangelists, puis propagation.
 
