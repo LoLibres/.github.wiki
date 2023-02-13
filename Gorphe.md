@@ -7,6 +7,7 @@
 
 ### Anastasiia Tymoshchuk
 _Associate director of Engineering @Soundwide, Berlin_
+
 ![](https://fosdem.org/2023/schedule/speaker/anastasiia_tymoshchuk/848f72d54abe289bb0ae979faa6edb294a477245545cfc501d0173f27526cd75.jpg)
 
 ###
