@@ -3,8 +3,14 @@
 # Construire une entreprise évolutive basée sur OSS
 ![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
 
+
+***
+
 ## Lien vers la conférence 
 [Building a scalable OSS Based Business](https://fosdem.org/2023/schedule/event/business_guidebook/)
+
+
+***
 
 ## Conférencier
 [Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf](https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
@@ -26,24 +32,27 @@ De nombreux utilisateurs vont télécharger l'application pour la déployer et l
 
 Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires avec suffisamment de valeur ajoutée pour inciter l'utilisateur à devenir client.
 
-Communications by evangelists, puis propagation.
+Par ailleurs, plus le projet fédère un grand nombre d'utilisateurs, plus les clients potentiels seront nombreux.
+Il s'agit alors de développer une communauté guidée elle-même par des évangelistes, qui permettront d'augmenter la visibilité du projet.
+Matt Yonkovit,  met l'accent sur le fait que dans le futur le dévelopement marketing d'une entreprise sera dépendant de la gestion communautaire et non l'inverse comme c'est le cas aujourd'hui.
+
+Le conférencier diffuse également certains conseils afin de développer un projet open source avec succès. Je note pour ma part que ces conseils cependant ne se limitent pas aux projets open source:
+* Créer une interface utilisateur agréable et adaptée aussi bien aux nouveaux utilisateurs qu'aux plus avancés.
+* Configurer des valeurs par défaut à l'application, afin qu'elle soit prête à l'emploi.
+* Permettre un debuggage facile. L'application sans bug n'existe pas, il faut permettre une analyse détailler des potentiels problèmes techniques.
+* Connaitre ses utilisateurs et leurs besoins afin de satisfaire leurs attentes.
+* Créer du contenu comme des tutoriaux, des videos, des forums de discussions, une page support pour éviter aux utilisateurs de se sentir seul en cas de problèmes.
+* Communiquer, faites usage par exemple, du newsjacking.
 
 Solve a need / bring awareness
 
 Understand the product value
 
-Why is the product better, know your user by taking into account their needs.
 Meet or exceed expectations
-Good UI for both beginners and advanced users
-Grow a Community, it is the driver for adoption and awareness.
-Community will superceed marketing
 
- adoption : - content - newsjacking
-
-Easy to use : - installation -defaults value
-- UI - debug
 
 ## Utilisation de metrics
+
 Metrics :
 awareness
 - traffic - stars - engagement with tutorial or documentation - unique views - pricing page
@@ -52,7 +61,6 @@ usage
 - nb of downloads
 - sign ups
 - long term users
-
 
 
 conversion retention
