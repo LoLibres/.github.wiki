@@ -1,7 +1,7 @@
 # [Home](https://github.com/LoLibres/.github/wiki)
 
-# FOSDEM
+# [FOSDEM](https://github.com/LoLibres/.github/wiki/FOSDEM)
 
 ## FOSDEM 2023
 
-### fgallaire
+### [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire)
