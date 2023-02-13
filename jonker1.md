@@ -10,7 +10,7 @@
 [Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf](https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
 
 ## Résumé
-Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au dela du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
+Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au delà du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
 
 ## Business Models
 #### Open core
