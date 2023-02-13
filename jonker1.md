@@ -4,19 +4,15 @@
 ![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
 
 
-***
-
 ## Lien vers la conférence 
 [Building a scalable OSS Based Business](https://fosdem.org/2023/schedule/event/business_guidebook/)
 
-
-***
 
 ## Conférencier
 [Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf](https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
 
 ## Résumé
-Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au delà du modèle gratuit et pour lequel l'utilisateur sera prêt à payer.
+Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au delà du modèle gratuit et pour lequel l'utilisateur sera prêt à payer. Le succès d'un projet open source est différent d'un succès commercial. L'utilisation en masse de l'outil n'est pas suffisant, il faut convertir les utilisateurs en clients. 
 
 ## Business Models
 #### Open core
@@ -30,13 +26,13 @@ Les projets developpant des applications open source sont très différents des 
 Comme nous le mentionions, la bascule des clients en mode payant est la clé d'un projet open source.
 De nombreux utilisateurs vont télécharger l'application pour la déployer et la tester, certains d'entre eux continueront l'utilisation en production et peu basculeront en mode payant.
 
-Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires avec suffisamment de valeur ajoutée pour inciter l'utilisateur à devenir client.
+Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplémentaires avec suffisamment de valeur ajoutée pour inciter l'utilisateur à devenir client. 
 
 Par ailleurs, plus le projet fédère un grand nombre d'utilisateurs, plus les clients potentiels seront nombreux.
 Il s'agit alors de développer une communauté guidée elle-même par des évangelistes, qui permettront d'augmenter la visibilité du projet.
 Matt Yonkovit,  met l'accent sur le fait que dans le futur le dévelopement marketing d'une entreprise sera dépendant de la gestion communautaire et non l'inverse comme c'est le cas aujourd'hui.
 
-Le conférencier diffuse également certains conseils afin de développer un projet open source avec succès. Je note pour ma part que ces conseils cependant ne se limitent pas aux projets open source:
+Le conférencier diffuse également certains conseils afin de développer un projet open source avec succès. _Je note pour ma part que ces conseils cependant ne se limitent pas aux projets open source_:
 * Créer une interface utilisateur agréable et adaptée aussi bien aux nouveaux utilisateurs qu'aux plus avancés.
 * Configurer des valeurs par défaut à l'application, afin qu'elle soit prête à l'emploi.
 * Permettre un debuggage facile. L'application sans bug n'existe pas, il faut permettre une analyse détailler des potentiels problèmes techniques.
@@ -51,22 +47,26 @@ Understand the product value
 Meet or exceed expectations
 
 
+
 ## Utilisation de metrics
 
-Metrics :
-awareness
-- traffic - stars - engagement with tutorial or documentation - unique views - pricing page
+Comme tout projet, le recueil d'informations est vital pour évaluer les progrés et prendre les décisions adéquates. De nombreux types de metrics existent, voici les plus importantes pour un projet open source. Elles sont classées par catégories :
 
-usage
-- nb of downloads
-- sign ups
-- long term users
+1. Visibilité
+- Le traffic sur le site web
+- Le rating de application (nombre d'etoiles)
+- L'engagement de la communauté par les tutoriaux et la documentation disponible
+- Le nombre de vues uniques
+- Les consultations de la page des prix
 
+2. Utilisation
+- Le nombre de téléchargements
+- Les enregistrements de nouveaux utilisateurs
+- Les Utilisateurs de long terme
 
-conversion retention
+3. Conversion 
+- Le ration clients/utilisateurs
 
-Open source adoption is different than commercial success -> conversion from free to pay
-User to customer ratio
+4. Rétention
 
-Careful with metrics
-- stars can be bought- bots can download
+Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
