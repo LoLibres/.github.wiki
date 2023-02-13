@@ -4,7 +4,7 @@ Chaque étudiant doit créer sa propre page du Wiki avec son nom d'utilisateur c
 
 Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut tout modifier. Vous veuillerez donc à ne pas modifier les pages ayant comme nom celui d'un autre utilisateur.
 
-# Liste
+# FOSDEM 2023
 
 - [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire#fosdem-2023)
 - [jonker1](https://github.com/LoLibres/.github/wiki/jonker1)
