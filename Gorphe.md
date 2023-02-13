@@ -5,7 +5,7 @@
 
 # Continuous documentation for your python code
 
-### Auteur:
+### Conférencière
 
 Anastasiia Tymoshchuk
 _Associate director of Engineering @Soundwide, Berlin_
