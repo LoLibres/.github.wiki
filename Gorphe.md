@@ -3,7 +3,8 @@
 
 ## TP:  FOSDEM 2023
 
-# Continuous documentation for your python code
+# Documentation continue de votre code python
+Continuous documentation for your python code
 
 ### Conférencière
 
@@ -26,19 +27,35 @@ _Associate director of Engineering @Soundwide, Berlin_
 **Plan de l'analyse de conférence:**
 
 1. Introduction et contexte
-2. Résumé
-3. Commentaires
+2. Approche orientée sur les objectifs
+3. Approche orientée sur l'apprentissage
+4. Approche orientée sur la compréhension
+5. Approche orientée sur l'information
+6. Commentaires
 
 
 
 
 ## 1. Introduction et contexte
 
+Documentez-vous votre code ? 
+
+Pensez-vous que c'est important ?
+
+Imaginez que vous retourniez voir votre code 6 mois plus tard ... il y a une forte probabilité que vous deviez passer un certain temps à retrouver comment fonctionne votre code.
+Ou imaginez que votre mission est débugger un code en production écrit par quelqu'un d'autre, en absence de documentation et sans que personne ne connaisse actuellement le fonctionnement du code.  
+
+Il y a de nombreux bénéfices à 
+
+## 2. Approche orientée sur les objectifs : Guides méthodologiques
 
 
-## 2. Résumé de la conférence
+## 3. Approche orientée sur l'apprentissage : Tutoriels
 
+## 4. Approche orientée sur la compréhension : Explications
 
-## 3. Commentaires
+## 5. Approche orientée sur l'information : Références
+
+## 6. Commentaires
 
 Le concept était d’apparence assez classique : discuter le bénéfice d’une documentation adéquate et mise à jour de son code python. La forme était cependant originale et bien racontée, et le contenu était structuré de façon très compréhensible et adaptée.
