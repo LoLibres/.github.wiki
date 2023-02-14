@@ -26,7 +26,7 @@ _Associate director of Engineering @Soundwide, Berlin_
 **Plan de l'analyse de conférence:**
 
 1. Introduction et contexte
-2. Résumé de la conférence
+2. Résumé
 3. Commentaires
 
 
@@ -34,10 +34,11 @@ _Associate director of Engineering @Soundwide, Berlin_
 
 ## 1. Introduction et contexte
 
-Cette conférence de la catégorie PYTHON a eu lieu le dimanche 5 février à 15h. J’y ai assisté en direct et l’ai trouvé intéressante, grâce particulièrement au talent d’orateur d’Anastasiia Tymoshchuk. Sa vidéo n’est malheureusement pas en ligne sur le site du FOSDEM pour l’instant (edit 10/02/2023: elle est enfin en ligne).
-Le concept était d’apparence assez classique : discuter le bénéfice d’une documentation adéquate et mise à jour de son code python. La forme était cependant originale et bien racontée, et le contenu était structuré de façon très compréhensible et adaptée.
+
 
 ## 2. Résumé de la conférence
 
 
 ## 3. Commentaires
+
+Le concept était d’apparence assez classique : discuter le bénéfice d’une documentation adéquate et mise à jour de son code python. La forme était cependant originale et bien racontée, et le contenu était structuré de façon très compréhensible et adaptée.
