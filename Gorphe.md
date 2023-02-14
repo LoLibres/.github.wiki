@@ -57,7 +57,7 @@ Il y a de **nombreux bénéfices** à implémenter une **documentation continue*
 . Contribution simplifiée si votre code est open source. 
 
 
-[The Documentation System](https://documentation.divio.com) identifie non pas une chose appelée **Documentation**, mais quatre: les **guides méthodologiques** (approches orientées sur les objectifs ou sur les problèmes), les **tutoriels **(approches orientées sur l'apprentissage), les **explications** (approches orientées sur la compréhension), et les **références** (approches orientées sur l'information).
+[The Documentation System](https://documentation.divio.com) identifie non pas une chose appelée **Documentation**, mais quatre: les **guides méthodologiques** (approches orientées sur les objectifs ou sur les problèmes), les **tutoriels** (approches orientées sur l'apprentissage), les **explications** (approches orientées sur la compréhension), et les **références** (approches orientées sur l'information).
 
 
 ## 2. Approche orientée sur les objectifs : Guides méthodologiques
