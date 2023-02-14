@@ -35,7 +35,7 @@ _Associate director of Engineering @Soundwide, Berlin_
 3. Approche orientée sur l'apprentissage
 4. Approche orientée sur la compréhension
 5. Approche orientée sur l'information
-6. Commentaires
+6. Les outils
 
 
 
@@ -69,6 +69,6 @@ Il y a de **nombreux bénéfices** à implémenter une **documentation continue*
 
 ## 5. Approche orientée sur l'information : Références
 
-## 6. Commentaires
+## 6. Outils
 
 Le concept était d’apparence assez classique : discuter le bénéfice d’une documentation adéquate et mise à jour de son code python. La forme était cependant originale et bien racontée, et le contenu était structuré de façon très compréhensible et adaptée.
