@@ -10,6 +10,8 @@ _Continuous documentation for your python code_
 
 Anastasiia Tymoshchuk
 _Associate director of Engineering @Soundwide, Berlin_
+[github.com/atymoshchuk](https://github.com/atymoshchuk)
+
 
 ![](https://fosdem.org/2023/schedule/speaker/anastasiia_tymoshchuk/848f72d54abe289bb0ae979faa6edb294a477245545cfc501d0173f27526cd75.jpg)
 
@@ -45,7 +47,13 @@ Pensez-vous que c'est important ?
 Imaginez que vous retourniez voir votre code 6 mois plus tard ... il y a une forte probabilité que vous deviez passer un certain temps à retrouver comment fonctionne votre code.
 Ou imaginez que votre mission est débugger un code en production écrit par quelqu'un d'autre, en absence de documentation et sans que personne ne connaisse actuellement le fonctionnement du code.  
 
-Il y a de nombreux bénéfices à 
+Il y a de nombreux bénéfices à implémenter une documentation continue de votre code:
+. Embarquement facile de nouveaux membres d'équipe
+. Partage facile de connaissance
+. Mise à jour facilitée, 
+. et plus !
+
+
 
 ## 2. Approche orientée sur les objectifs : Guides méthodologiques
 
