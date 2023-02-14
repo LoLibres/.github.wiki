@@ -4,7 +4,7 @@
 ## TP:  FOSDEM 2023
 
 # Documentation continue de votre code python
-Continuous documentation for your python code
+_Continuous documentation for your python code_
 
 ### Conférencière
 
