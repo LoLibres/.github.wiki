@@ -10,6 +10,7 @@ _Continuous documentation for your python code_
 
 Anastasiia Tymoshchuk
 _Associate director of Engineering @Soundwide, Berlin_
+
 [github.com/atymoshchuk](https://github.com/atymoshchuk)
 
 
