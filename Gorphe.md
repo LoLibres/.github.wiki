@@ -4,7 +4,7 @@
 ## TP:  FOSDEM 2023
 
 # Documentation continue de votre code python
-_Continuous documentation for your python code_
+
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
@@ -21,14 +21,9 @@ _Associate director of Engineering @Soundwide, Berlin_
 
 ![](https://fosdem.org/2023/schedule/speaker/anastasiia_tymoshchuk/848f72d54abe289bb0ae979faa6edb294a477245545cfc501d0173f27526cd75.jpg)
 
-### Conférence
-
-[Lien vers la page de la conférence](https://fosdem.org/2023/schedule/event/python_continuous_documentation/)
 
 
-
-
-[Lien vers les slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
+[Slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
 
 **Plan de l'analyse de conférence:**
 
