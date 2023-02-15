@@ -49,12 +49,21 @@ Il y a de **nombreux bénéfices** à implémenter une **documentation continue*
 
 les guides méthodologiques sont des recettes, destinées à remplir un but identifié. Ils ne sont pas à confondre avec les tutoriels: les guides méthodologiques répondent à une question précise que pose l'utilisateur. 
 
-les guides méthodologiques sont simples et souvent faciles à écrire:
+les guides méthodologiques sont simples et souvent faciles à écrire, et doivent obéir à quelques règles:
 
 . _Fournir une série d'étapes claires_, à suivre dans l'ordre. Les guides méthodologiques doivent être fiables.
 
 . _Se concentrer sur les résultats_. les explications détaillées sont hors-sujet.
-. 
+
+. _Résoudre un problème particulier_. On suppose que le lecteur connaît déjà l'objectif à atteindre.
+
+. _Ne pas expliquer les concepts_. 
+
+. _Permettre une flexibilité_. Les guides méthodologiques doivent permettre plusieurs façons de résoudre un problème. 
+
+. _Rester succint_. L'utilisabilité est plus importante que la complétude. 
+
+. _Bien nommer les guides méthodologiques_. Le titre du document doit dire exactement à l'utilisateur ce qu'il fait.
 
 
 
