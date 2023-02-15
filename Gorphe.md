@@ -94,7 +94,7 @@ Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de 
 
 ## 6. Outils
 
-[Divio](https://docs.divio.com/en/latest/how-to/)
+
 
 [Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
 
