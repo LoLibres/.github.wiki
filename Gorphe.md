@@ -68,6 +68,24 @@ les guides méthodologiques sont simples et souvent faciles à écrire, et doive
 
 ## 3. Approche orientée sur l'apprentissage : Tutoriels
 
+Les tutoriels sont des leçons qui prennent le lecteur par la main à travers un processus destiné à un projet complet. ils sont ce dont un projet a besoin pour montrer à un débutant ce qu'il peut en faire. Les tutoriels sont orientés vers l'apprentissage, et plus spécifiquement _apprendre comment_ plutôt qu'_apprendre quoi_. Les tutoriels sont écrits en mode enseignant, et doivent pouvoir être suivis par un débutant complet. La plupart des logiciels ont - _au mieux_ - de très mauvais tutoriels, un frein à l'acquisition de nouveaux utilisateurs.
+
+Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de sens, robustes, et être maintenus à jour. Quelques règles sont à respecter:
+
+. _Permettre à l'utilisateur d'apprendre en faisant_. 
+
+. _Pouvoir démarrer_ même si l'utilisateur débutant ne fait pas ce qu'un expérimenté ferait. il ne s'agit pas d'un guide de bonnes pratiques.
+
+. _Etre sûr que le tutoriel fonctionne_. C'est le plus important, et doit mettre l'utilisateur en pleine confiance. 
+
+. _Etre sûr que l'utilisateur voit immédiatement les résultats_ même s'ils sont modestes. 
+
+. _Rendre le tutoriel réparable_ de façon fiable.  
+
+. _Se concentrer sur des étapes concrètes_, pas des concepts abstraits.
+
+. _Fournir le minimum d'explications nécessaires_.  
+
 ## 4. Approche orientée sur la compréhension : Explications
 
 ## 5. Approche orientée sur l'information : Références
