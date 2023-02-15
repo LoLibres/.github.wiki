@@ -23,16 +23,6 @@ _Associate director of Engineering @Soundwide, Berlin_
 
 [Slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
 
-**Plan de l'analyse de conférence:**
-
-1. Introduction et contexte
-2. Approche orientée sur les objectifs
-3. Approche orientée sur l'apprentissage
-4. Approche orientée sur la compréhension
-5. Approche orientée sur l'information
-6. Les outils
-
-
 
 
 ## 1. Introduction et contexte
