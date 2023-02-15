@@ -8,7 +8,7 @@ _Continuous documentation for your python code_
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
-| [Continuous documentation for your code] (https://fosdem.org/2023/schedule/event/python_continuous_documentation/)                 | Sunday | UD2.218A | Python | 15:00 | 15:30 |
+| [Continuous documentation for your code](https://fosdem.org/2023/schedule/event/python_continuous_documentation/)                 | Sunday | UD2.218A | Python | 15:00 | 15:30 |
 
 ### Conférencière
 
