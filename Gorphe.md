@@ -86,6 +86,8 @@ Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de 
 
 . _Fournir le minimum d'explications nécessaires_.  
 
+. _Rester sur les étapes que l'utilisateur doit faire_. Toutes les options de votre commande ne sont pas pertinentes pour l'utilisateur et n'ont pas besoin d'être décrites. 
+
 ## 4. Approche orientée sur la compréhension : Explications
 
 ## 5. Approche orientée sur l'information : Références
