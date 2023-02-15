@@ -94,9 +94,10 @@ Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de 
 
 ## 6. Outils
 
+[Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
 
 [simple_docs](https://github.com/atymoshchuk/simple_docs_setup)
 
-[Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
+[Read the Docs](https://readthedocs.org)
 
 
