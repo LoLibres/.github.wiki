@@ -65,8 +65,6 @@ les guides méthodologiques sont simples et souvent faciles à écrire, et doive
 
 . _Bien nommer les guides méthodologiques_. Le titre du document doit dire exactement à l'utilisateur ce qu'il fait.
 
-
-
 ## 3. Approche orientée sur l'apprentissage : Tutoriels
 
 ## 4. Approche orientée sur la compréhension : Explications
@@ -75,4 +73,7 @@ les guides méthodologiques sont simples et souvent faciles à écrire, et doive
 
 ## 6. Outils
 
-Le concept était d’apparence assez classique : discuter le bénéfice d’une documentation adéquate et mise à jour de son code python. La forme était cependant originale et bien racontée, et le contenu était structuré de façon très compréhensible et adaptée.
+[Divio](https://docs.divio.com/en/latest/how-to/)
+[Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
+
+
