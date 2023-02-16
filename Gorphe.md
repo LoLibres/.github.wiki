@@ -120,9 +120,16 @@ Leur écriture respecte quelques règles:
 
 [Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
 
-[simple_docs](https://github.com/atymoshchuk/simple_docs_setup)
+[MkDocs](https://realpython.com/python-project-documentation-with-mkdocs/)
 
-[Read the Docs](https://readthedocs.org)
 
-[Diataxis](https://diataxis.fr)
+## 7. Bibliographie
+
+1.[simple_docs](https://github.com/atymoshchuk/simple_docs_setup)
+
+2.[Read the Docs](https://readthedocs.org)
+
+3.[Diataxis](https://diataxis.fr)
+
+4.[Understand Legacy Code](https://understandlegacycode.com/blog/where-to-put-documentation/)
 
