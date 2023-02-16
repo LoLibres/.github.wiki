@@ -124,4 +124,5 @@ Leur écriture respecte quelques règles:
 
 [Read the Docs](https://readthedocs.org)
 
+[Diataxis](https://diataxis.fr)
 
