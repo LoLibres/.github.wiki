@@ -103,6 +103,19 @@ Les explications respectent un nombre limité de règles:
 
 ## 5. Approche orientée sur l'information : Références
 
+Les références sont des descriptions techniques de la machinerie et comment l'utiliser. Les références ont un seul rôle: décrire. Elles sont basées sur le code: elles décrivent les classes clés, les API, les fonctions, les champs, les attributs, les méthodes, et comment les utiliser. Les références sont des approches spécifiquement orientées sur l'information. Elles doivent être austères et aller directement au point précis. Il ne s'agit pas de guides méthodologiques, l'objectif n'est pas de guider l'utilisateur dans la méthode d'utilisation. 
+
+Leur écriture respecte quelques règles:
+
+. _Structurer la documentation autour du code_. La documentation de type références a la même structure que le code, afin que l'utilisateur puisse naviguer dans les deux en parallèle. 
+
+. _Etre cohérent_. Dans une documentation de type références la structure, le ton, le format, doivent être cohérents. 
+
+. _Se contenter de décrire_. La description est aussi claire et complète que possible, en évitant toute tentation de guide méthodologique. 
+
+. _Etre précis_. Les références doivent être précises et être maintenues à jour.  
+
+
 ## 6. Outils
 
 [Sphinx](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html)
