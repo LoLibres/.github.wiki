@@ -28,7 +28,7 @@ _Associate director of Engineering @Soundwide, Berlin_
 
 ## 1. Introduction et contexte
 
-Documentez-vous votre code ? 
+**Documentez-vous** votre code ? 
 
 Pensez-vous que c'est important ?
 
@@ -48,11 +48,11 @@ Il y a de **nombreux bénéfices** à implémenter une **documentation continue*
 
 ## 2. Approche orientée sur les objectifs : Guides méthodologiques
 
-les guides méthodologiques sont des recettes, destinées à remplir un but identifié. Ils ne sont pas à confondre avec les tutoriels: les guides méthodologiques répondent à une question précise que pose l'utilisateur. 
+les guides méthodologiques sont des recettes, destinées à remplir un **but identifié**. Ils ne sont pas à confondre avec les tutoriels: les guides méthodologiques répondent à une **question précise** que pose l'utilisateur. 
 
 les guides méthodologiques sont simples et souvent faciles à écrire, et doivent obéir à quelques règles:
 
-. _Fournir une série d'étapes claires_, à suivre dans l'ordre. Les guides méthodologiques doivent être fiables.
+. _Fournir une série d'étapes claires_, à suivre dans l'ordre. Les guides méthodologiques doivent être **fiables**.
 
 . _Se concentrer sur les résultats_. les explications détaillées sont hors-sujet.
 
@@ -62,19 +62,19 @@ les guides méthodologiques sont simples et souvent faciles à écrire, et doive
 
 . _Permettre une flexibilité_. Les guides méthodologiques doivent permettre plusieurs façons de résoudre un problème. 
 
-. _Rester succint_. L'utilisabilité est plus importante que la complétude. 
+. _Rester succint_. L'**utilisabilité** est plus importante que la complétude. 
 
-. _Bien nommer les guides méthodologiques_. Le titre du document doit dire exactement à l'utilisateur ce qu'il fait.
+. _Bien nommer les guides méthodologiques_. Le **titre** du document doit dire exactement à l'utilisateur ce qu'il fait.
 
 ## 3. Approche orientée sur l'apprentissage : Tutoriels
 
-Les tutoriels sont des leçons qui prennent le lecteur par la main à travers un processus destiné à un projet complet. ils sont ce dont un projet a besoin pour montrer à un débutant ce qu'il peut en faire. Les tutoriels sont orientés vers l'apprentissage, et plus spécifiquement _apprendre comment_ plutôt qu'_apprendre quoi_. Les tutoriels sont écrits en mode enseignant, et doivent pouvoir être suivis par un débutant complet. La plupart des logiciels ont - _au mieux_ - de très mauvais tutoriels, un frein à l'acquisition de nouveaux utilisateurs.
+Les tutoriels sont des **leçons** qui prennent le lecteur par la main à travers un processus destiné à un projet complet. ils sont ce dont un projet a besoin pour montrer à un débutant ce qu'il peut en faire. Les tutoriels sont orientés vers l'**apprentissage**, et plus spécifiquement _apprendre comment_ plutôt qu'_apprendre quoi_. Les tutoriels sont écrits en mode enseignant, et doivent pouvoir être suivis par un débutant complet. La plupart des logiciels ont - _au mieux_ - de très mauvais tutoriels, un frein à l'acquisition de nouveaux utilisateurs.
 
 Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de sens, robustes, et être maintenus à jour. Quelques règles sont à respecter:
 
 . _Permettre à l'utilisateur d'apprendre en faisant_. 
 
-. _Pouvoir démarrer_ même si l'utilisateur débutant ne fait pas ce qu'un expérimenté ferait. il ne s'agit pas d'un guide de bonnes pratiques.
+. _Pouvoir démarrer_ même si l'**utilisateur débutant** ne fait pas ce qu'un expérimenté ferait. il ne s'agit pas d'un guide de bonnes pratiques.
 
 . _Etre sûr que le tutoriel fonctionne_. C'est le plus important, et doit mettre l'utilisateur en pleine confiance. 
 
@@ -90,7 +90,7 @@ Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de 
 
 ## 4. Approche orientée sur la compréhension : Explications
 
-Les explications _ou discussions_ clarifient et éclairent un sujet particulier. Ce sont des documentations basées sur la compréhension. 
+Les explications _ou discussions_ **clarifient et éclairent** un sujet particulier. Ce sont des documentations basées sur la **compréhension**. 
 Elles sont discursives par nature, et permettent de prendre du recul sur l'application documentée. Ce type de documentation est rarement créée explicitement, et est souvent dispersée dans les autres sections. La section peut exister et être nommée _Background_, _Autres notes_, ou _Points clés_. 
 
 Les explications respectent un nombre limité de règles:
@@ -103,13 +103,13 @@ Les explications respectent un nombre limité de règles:
 
 ## 5. Approche orientée sur l'information : Références
 
-Les références sont des descriptions techniques de la machinerie et comment l'utiliser. Les références ont un seul rôle: décrire. Elles sont basées sur le code: elles décrivent les classes clés, les API, les fonctions, les champs, les attributs, les méthodes, et comment les utiliser. Les références sont des approches spécifiquement orientées sur l'information. Elles doivent être austères et aller directement au point précis. Il ne s'agit pas de guides méthodologiques, l'objectif n'est pas de guider l'utilisateur dans la méthode d'utilisation. 
+Les références sont des **descriptions** techniques de la machinerie et comment l'utiliser. Les références ont un seul rôle: décrire. Elles sont **basées sur le code**: elles décrivent les classes clés, les API, les fonctions, les champs, les attributs, les méthodes, et comment les utiliser. Les références sont des approches spécifiquement orientées sur l'**information**. Elles doivent être austères et aller directement au point précis. Il ne s'agit pas de guides méthodologiques, l'objectif n'est pas de guider l'utilisateur dans la méthode d'utilisation. 
 
 Leur écriture respecte quelques règles:
 
 . _Structurer la documentation autour du code_. La documentation de type références a la même structure que le code, afin que l'utilisateur puisse naviguer dans les deux en parallèle. 
 
-. _Etre cohérent_. Dans une documentation de type références la structure, le ton, le format, doivent être cohérents. 
+. _Etre cohérent_. Dans une documentation de type références, la structure, le ton, le format, doivent être cohérents. 
 
 . _Se contenter de décrire_. La description est aussi claire et complète que possible, en évitant toute tentation de guide méthodologique. 
 
