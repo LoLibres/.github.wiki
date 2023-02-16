@@ -90,6 +90,17 @@ Les tutoriels doivent être utiles aux débutants, faciles à suivre, pleins de 
 
 ## 4. Approche orientée sur la compréhension : Explications
 
+Les explications _ou discussions_ clarifient et éclairent un sujet particulier. Ce sont des documentations basées sur la compréhension. 
+Elles sont discursives par nature, et permettent de prendre du recul sur l'application documentée. Ce type de documentation est rarement créée explicitement, et est souvent dispersée dans les autres sections. La section peut exister et être nommée _Background_, _Autres notes_, ou _Points clés_. 
+
+Les explications respectent un nombre limité de règles:
+
+. _Fournir un contexte_. Les explications détaillent le background, le contexte, et le _pourquoi_ - decisions, raisons historiques, contraintes techniques.  
+
+. _Discuter les alternatives et les opinions_ ou les multiples différentes approches pour la même question.
+
+. _Ne pas fournir d'instructions_. Les explications ne fournissent pas la discussion technique des autres documentations.  
+
 ## 5. Approche orientée sur l'information : Références
 
 ## 6. Outils
