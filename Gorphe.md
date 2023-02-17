@@ -36,10 +36,15 @@ Pensez-vous que c'est important ?
 Ou imaginez que votre mission est de débugger un code en production écrit par quelqu'un d'autre, en absence de documentation et sans que personne ne connaisse actuellement le fonctionnement du code...  
 
 Il y a de **nombreux bénéfices** à implémenter une **documentation continue** de votre code:
-. Embarquement facile de nouveaux membres d'équipe
-. Partage facile de connaissance
+
+. Embarquement facile de nouveaux membres d'équipe,
+
+. Partage facile de connaissance,
+
 . Mise à jour facilitée, 
+
 . Visibilité des objectifs et motivations de chaque partie du code,
+
 . Contribution simplifiée si votre code est open source. 
 
 
