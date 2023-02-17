@@ -39,13 +39,13 @@ Il y a de **nombreux bénéfices** à implémenter une **documentation continue*
 
 . Embarquement facile de nouveaux membres d'équipe,
 
-. Partage facile de connaissance,
+. **Partage** facile de connaissance,
 
-. Mise à jour facilitée, 
+. **Mise à jour** facilitée, 
 
 . Visibilité des objectifs et motivations de chaque partie du code,
 
-. Contribution simplifiée si votre code est open source. 
+. **Contribution** simplifiée si votre code est **open source**. 
 
 
 [The Documentation System](https://documentation.divio.com) identifie non pas une seule chose appelée **Documentation**, mais quatre: les **guides méthodologiques** (approches orientées sur les objectifs ou sur les problèmes), les **tutoriels** (approches orientées sur l'apprentissage), les **explications** (approches orientées sur la compréhension), et les **références** (approches orientées sur l'information).
