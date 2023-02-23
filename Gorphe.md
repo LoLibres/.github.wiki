@@ -1,7 +1,4 @@
-# Atelier de recherches encadrées 2022-2023
-
-
-## TP:  FOSDEM 2023
+_Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 
 # Documentation continue de votre code python
