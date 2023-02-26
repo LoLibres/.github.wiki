@@ -1,5 +1,3 @@
--- Draft status
-
 # Construire une entreprise évolutive basée sur OSS
 
 ![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
@@ -14,9 +12,12 @@
 
 [Matt Yonkovit](https://fosdem.org/2023/schedule/speaker/matt_yonkovit/) responsable de la stratégie open source chez [Scarf](https://about.scarf.sh/), entreprise développant des outils de metrics pour applications open source.
 
+
 ## Résumé
 
 Les projets developpant des applications open source sont très différents des autres car les utilisateurs sont déjà existants. L'application est déjà disponible et mise en production. L'objectif du projet est alors de créer un besoin qui va au delà du modèle gratuit et pour lequel l'utilisateur sera prêt à payer. Le succès d'un projet open source est différent d'un succès commercial. L'utilisation en masse de l'outil n'est pas suffisant, il faut convertir les utilisateurs en clients. 
+
+> **If that car was open source, you can set the price of the car but someone can simply take it home and not pay you or anyone.**
 
 ### Business Models
 
@@ -37,20 +38,16 @@ Il s'agit donc d'habituer l'utilisateur tout en créeant des besoins supplément
 Par ailleurs, plus le projet fédère un grand nombre d'utilisateurs, plus les clients potentiels seront nombreux.
 Il s'agit alors de développer une communauté guidée elle-même par des évangelistes, qui permettront d'augmenter la visibilité du projet.
 Matt Yonkovit,  met l'accent sur le fait que dans le futur le dévelopement marketing d'une entreprise sera dépendant de la gestion communautaire et non l'inverse comme c'est le cas aujourd'hui.
+L'outil open source doit non seulement résoudre un probléme avec une business value, mais aussi marquer les esprits pour permettre sa diffusion via recommandation ou bouche à oreille.
 
-Le conférencier diffuse également certains conseils afin de développer un projet open source avec succès. _Je note pour ma part que ces conseils cependant ne se limitent pas aux projets open source_:
+Le conférencier diffuse également certains conseils afin de développer un projet open source avec succès. _Je note pour ma part que ces conseils ne se limitent cependant pas aux projets open source_:
 * Créer une interface utilisateur agréable et adaptée aussi bien aux nouveaux utilisateurs qu'aux plus avancés.
 * Configurer des valeurs par défaut à l'application, afin qu'elle soit prête à l'emploi.
 * Permettre un debuggage facile. L'application sans bug n'existe pas, il faut permettre une analyse détailler des potentiels problèmes techniques.
 * Connaitre ses utilisateurs et leurs besoins afin de satisfaire leurs attentes.
 * Créer du contenu comme des tutoriaux, des videos, des forums de discussions, une page support pour éviter aux utilisateurs de se sentir seul en cas de problèmes.
-* Communiquer, faites usage par exemple, du newsjacking.
+* Communiquer, faites usage par exemple, du newsjacking (publier sur des sujets d'actualité.
 
-Solve a need / bring awareness
-
-Understand the product value
-
-Meet or exceed expectations
 
 ### Utilisation de metrics
 
@@ -69,11 +66,13 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 - Les Utilisateurs de long terme
 
 3. Conversion 
-- Le ration clients/utilisateurs
+- Le ratio clients/utilisateurs
 
 4. Rétention
+- Longévité des clients
+- Taux d'abandons
 
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
-> **If that car was open source, you can set the price of the car but someone can simply take it home and not pay you or anyone.**
+
 
