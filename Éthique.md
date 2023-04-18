@@ -4,4 +4,4 @@ Chaque étudiant doit réutiliser sa propre avec son nom d'utilisateur, en struc
 
 # Éthique 2023
 
-- [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire#éthique)
+- [fgallaire](fgallaire#éthique)
