@@ -1,7 +1,7 @@
 _Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 
-# Documentation continue de votre code python
+# FOSDEM : Documentation continue de votre code python
 
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
@@ -134,4 +134,9 @@ Leur écriture respecte quelques règles:
 3.[Diataxis](https://diataxis.fr)
 
 4.[Understand Legacy Code](https://understandlegacycode.com/blog/where-to-put-documentation/)
+
+
+# COPYLEFT
+
+![image](https://user-images.githubusercontent.com/55149590/232904352-73a6947d-f8c7-42d0-93ae-f14c909a31b4.png)
 
