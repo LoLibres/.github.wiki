@@ -1,6 +1,6 @@
 # Consignes
 
-Chaque étudiant doit réutiliser sa propre avec son nom d'utilisateur, en structurant le contenu dans une deuxième partie.
+Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisateur, en structurant le contenu dans une deuxième partie.
 
 # Éthique 2023
 
