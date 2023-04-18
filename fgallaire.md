@@ -16,3 +16,7 @@
 # Éthique
 
 ## Qu'est-ce que le copyleft ?
+
+# Telegram
+
+## Le monde selon Telegram
