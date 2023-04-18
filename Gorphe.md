@@ -3,14 +3,11 @@ _Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 # FOSDEM 
 
- * Documentation continue de votre code python *
-
-
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
 | [Continuous documentation for your code](https://fosdem.org/2023/schedule/event/python_continuous_documentation/)                 | Sunday | UD2.218A | Python | 15:00 | 15:30 |
 
-### Conférencière
+### Documentation continue de votre code python
 
 [Anastasiia Tymoshchuk](https://github.com/atymoshchuk)
 
