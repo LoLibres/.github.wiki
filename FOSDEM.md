@@ -10,4 +10,4 @@ Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut 
 - [jonker1](https://github.com/LoLibres/.github/wiki/jonker1)
 - [Gorphe](https://github.com/LoLibres/.github/wiki/Gorphe)
 - [Rina](https://github.com/LoLibres/.github/wiki/Rina)
-- [Clara] (https://github.com/LoLibres/.github/wiki/Clara)
+- [Clara](https://github.com/LoLibres/.github/wiki/Clara)
