@@ -1,5 +1,6 @@
+# L'UTILISATION DES LOGICIELS LIBRES PAR LA NASA 
 
-# Les objectifs majeurs de la NASA 
+## Les objectifs majeurs de la NASA
 
 Dans sa conférence sur l’utilisation des logiciels libres par la NASA, le docteur Steve Crawford évoque en plusieurs points l’importance de ces derniers dans l’accomplissement des missions que l’agence spatiale s’est confiée. Il énonce ainsi les trois objectifs majeurs de la NASA :  
 
@@ -27,6 +28,6 @@ En outre, la NASA s’est engagée à une certaine transparence dans ses recherc
 
 - Facilité l’inclusion, la transparence et la reproductibilité de la science 
 
-### Les logiciels libres, un investissement nécessaire mais coûteux
+## Les logiciels libres, un investissement nécessaire mais coûteux
 
 Pour autant, ce passage de la NASA au logiciel libre a un coût, estimé à 40 millions d’euros sur 5 ans. Il permettra ainsi aux individus de contribuer directement aux codes d’open source de la NASA ou bien de fournir son propre code. Malgré cette contrainte, le passage à l’open source est nécessaire au développement de la population mondiale, notamment d’un point de vue écologique. Le POWER Project permet de fournir des données solaires et météorologiques au monde entier dans le but de contribuer au développement des énergies renouvelables, à l’efficacité énergétique des bâtiments et aux besoins agricoles.   
