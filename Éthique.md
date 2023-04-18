@@ -1,8 +1,8 @@
 # Consignes
 
-Chaque étudiant doit réutiliser sa propre avec son nom d'utilisateu, en strucrurant le contenu dans une deuxième partie.
+Chaque étudiant doit réutiliser sa propre avec son nom d'utilisateu, en structurant le contenu dans une deuxième partie.
 
-# FOSDEM 2023
+# Éthique 2023
 
 - [fgallaire](https://github.com/LoLibres/.github/wiki/fgallaire#ethique)
 - [jonker1](https://github.com/LoLibres/.github/wiki/jonker1)
