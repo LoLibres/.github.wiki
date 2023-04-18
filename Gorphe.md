@@ -135,6 +135,9 @@ Leur écriture respecte quelques règles:
 
 4.[Understand Legacy Code](https://understandlegacycode.com/blog/where-to-put-documentation/)
 
+# ETHIQUE
+
+# TELEGRAM
 
 # COPYLEFT
 
