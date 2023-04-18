@@ -3,7 +3,7 @@ _Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 # FOSDEM 
 
-Documentation continue de votre code python
+ * Documentation continue de votre code python *
 
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
