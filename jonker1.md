@@ -75,5 +75,6 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
 # Copyleft
-(https://user-images.githubusercontent.com/73788308/233392232-0cb9d18c-350e-4dc8-8eba-b763af8c38b5.png)
+
+![copyleft](https://user-images.githubusercontent.com/73788308/233393763-351c7ab1-11c0-4902-818e-961b31afa500.png)
 
