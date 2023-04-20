@@ -75,10 +75,9 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
-# Ethique
-![éthique]
+# Éthique
 
-## Qu'est ce que Copyleft ?
+## Qu'est ce que Copyleft ? // Draft
 
 Copyleft est une méthode de protection des libertés des utilisateurs de logiciels libres, en garantissant que ces libertés sont maintenues pour toutes les versions modifiées et distribuées ultérieurement. C'est un méthode moins restrictive que les alternatives aux logiciels propriétaires.
 
