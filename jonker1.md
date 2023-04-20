@@ -1,7 +1,8 @@
-# Construire une entreprise évolutive basée sur OSS
+# FOSDEM 23
 
 ![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
 
+## Construire une entreprise évolutive basée sur OSS
 
 ## Lien vers la conférence 
 
