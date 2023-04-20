@@ -9,10 +9,3 @@ Pour vous aider dans l'apprentissage de la syntaxe Markdown, vous pouvez vous ai
 * [Telegram](telegram)
 * [Copyleft](copyleft)
 
-# Copyleft 2024
-
-Je lance les hostilités :) 
-jonker1
-
-![copyleft](https://user-images.githubusercontent.com/73788308/233392232-0cb9d18c-350e-4dc8-8eba-b763af8c38b5.png)
-
