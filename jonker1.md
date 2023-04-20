@@ -75,6 +75,18 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
+# Ethique
+
+## Qu'est ce que Copyleft ?
+
+Copyleft est une méthode de protection des libertés des utilisateurs de logiciels libres, en garantissant que ces libertés sont maintenues pour toutes les versions modifiées et distribuées ultérieurement. C'est un méthode moins restrictive que les alternatives aux logiciels propriétaires.
+
+En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence de Copyleft pour protéger son œuvre, qui permettra à d'autres de l'utiliser, de la modifier et de la redistribuer tout en s'assurant que les versions modifiées restent également ouvertes et libres.
+
+Les licences GNU et MIT sont les plus courramment utilisées dans les logiciels libres.
+
+# Telegram
+
 # Copyleft
 
 ![copyleft](https://user-images.githubusercontent.com/73788308/233393763-351c7ab1-11c0-4902-818e-961b31afa500.png)
