@@ -5,3 +5,4 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 # Éthique 2023
 
 - [fgallaire](fgallaire#éthique)
+- [jonker1](jonker1#éthique)
