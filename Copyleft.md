@@ -5,3 +5,4 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 # Copyleft 2023
 
 - [fgallaire](fgallaire#copyleft)
+- [jonker1](jonker1#copyleft)
