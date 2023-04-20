@@ -83,7 +83,21 @@ Copyleft est une méthode de protection des libertés des utilisateurs de logici
 
 En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence de Copyleft pour protéger son œuvre, qui permettra à d'autres de l'utiliser, de la modifier et de la redistribuer tout en s'assurant que les versions modifiées restent également ouvertes et libres.
 
-Les licences GNU et MIT sont les plus courramment utilisées dans les logiciels libres.
+Les licences GNU et MIT sont les plus couramment utilisées dans les logiciels libres.
+
+Recherche parallèle:
+Les licences libres les plus courantes :
+
+* Licence publique générale GNU (GPL) : c'est la licence la plus utilisée pour les logiciels libres. Elle permet aux utilisateurs de copier, distribuer et modifier le logiciel tout en garantissant que les versions modifiées soient également libres et ouvertes.
+
+* Licence MIT : cette licence est plus permissive que la GPL. Elle permet aux utilisateurs de copier, distribuer et modifier le logiciel, même à des fins commerciales, mais ne garantit pas que les versions modifiées soient également libres et ouvertes.
+
+* Licence Apache : cette licence est également permissive et permet aux utilisateurs de copier, distribuer et modifier le logiciel à des fins commerciales ou non commerciales. Elle exige toutefois que les utilisateurs donnent crédit aux auteurs originaux et incluent une copie de la licence dans toutes les distributions.
+
+* Licence Creative Commons : il s'agit d'une famille de licences qui s'appliquent à toutes sortes de contenus créatifs, notamment les œuvres d'art, les textes et les vidéos. Ces licences permettent aux créateurs de définir les conditions d'utilisation de leur travail, allant de la simple attribution à l'utilisation non commerciale et à la modification.
+
+* Licence BSD : cette licence est très permissive et permet aux utilisateurs de copier, distribuer et modifier le logiciel, y compris à des fins commerciales, sans garantir que les versions modifiées soient également libres et ouvertes.
+
 
 # Telegram
 
