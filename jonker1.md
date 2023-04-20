@@ -76,6 +76,7 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
 # Ethique
+![éthique]
 
 ## Qu'est ce que Copyleft ?
 
