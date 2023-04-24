@@ -103,5 +103,5 @@ Les licences libres les plus courantes :
 
 # Copyleft
 
-![copyleft](https://user-images.githubusercontent.com/73788308/233393763-351c7ab1-11c0-4902-818e-961b31afa500.png)
+![record](https://user-images.githubusercontent.com/73788308/233922686-177d8e73-8f2e-4182-8a31-e6b133b3bd15.png)
 
