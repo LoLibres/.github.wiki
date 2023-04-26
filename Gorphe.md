@@ -1,13 +1,12 @@
 _Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 
-# FOSDEM 
+# FOSDEM : Documentation continue de votre code python
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
 | [Continuous documentation for your code](https://fosdem.org/2023/schedule/event/python_continuous_documentation/)                 | Sunday | UD2.218A | Python | 15:00 | 15:30 |
 
-### Documentation continue de votre code python
 
 [Anastasiia Tymoshchuk](https://github.com/atymoshchuk)
 
@@ -134,11 +133,13 @@ Leur écriture respecte quelques règles:
 
 4.[Understand Legacy Code](https://understandlegacycode.com/blog/where-to-put-documentation/)
 
-# ETHIQUE
+# ETHIQUE : La propriété logicielle, le paradoxe théorique
+
+commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : "Ethique des logiciels libres", Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003
+
+
 
 # TELEGRAM
-
-
 
 # COPYLEFT
 
