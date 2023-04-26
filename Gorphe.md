@@ -137,6 +137,7 @@ Leur écriture respecte quelques règles:
 
 commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : "Ethique des logiciels libres", Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003
 
+Le concept de "LOGICIEL" (software) a été développé pour signifier les parties modifiables donc programmables d'un ordinateur en comparaison au non modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme métaphore de l'acquis. 
 
 
 # TELEGRAM
