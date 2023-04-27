@@ -119,24 +119,26 @@ _Recherche annexe des licences libres les plus courantes :_
 
 
 
-# Telegram // Draft
+# Telegram 
 
-## Le monde selon Telegram (ou Telegram selon le Monde)
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" width="200"/>
+
+## Le monde selon Telegram
 
 [Lien vers l'article](https://reflets.info/articles/le-monde-selon-telegram) _daté du 6 octobre 2016_
 
 Telegram est devenu une alternative populaire à WhatsApp et à d'autres applications de messagerie en raison de sa sécurité et de son chiffrement.
-L'article examine les controverses entourant Telegram, notamment son utilisation par des groupes terroristes pour communiquer et planifier des attaques.  Telegram a travaillé pour lutter contre l'utilisation abusive de sa plateforme par des groupes extrémistes, mais que cela reste un défi.
+L'auteur de cet article vérifie minitieusement les propos d'un développeur d'instagram, qui expliquait la nature décentralisée de infrastucture de l'application de messagerie «répartie sur plusieurs points de la planète, pour des raisons de vitesse et de sécurité ».
+Ainsi, Telegram se mettrait « hors de portée des États », non seulement en s'abritant derrière une structure juridique complexe et par l'usage du chiffrement, mais aussi par le truchement d'une infrastructure distribuée.
 
-L'article "Le monde selon Telegram" décrit comment l'application de messagerie instantanée Telegram a gagné en popularité ces dernières années en tant qu'alternative à WhatsApp, Facebook Messenger et d'autres applications de messagerie. L'article explore également certaines des caractéristiques de Telegram qui attirent les utilisateurs, telles que la sécurité et la confidentialité des données, ainsi que la capacité de créer des groupes et des chaînes pour partager des informations et des contenus avec un public plus large.
+L'investigation de l'auteur mène à 5 data centers situés aux Etats-Unis, aux Pays-Bas et à Singapour, on parle ainsi d'infrastructure distribuée.
+Le serveur Telegram auquel un utilisateur sera connecté sera le datacenter le plus proche de sa position géographique.
 
-L'article aborde également les préoccupations liées à Telegram, notamment sa réputation de plateforme utilisée par les extrémistes et les criminels pour communiquer en toute sécurité. L'article examine également les mesures prises par Telegram pour lutter contre l'utilisation abusive de la plateforme, telles que la suppression de contenus illégaux et la coopération avec les autorités.
+<img src="https://reflets.info/system/images/attachments/1cfd4ff5-1452-4982-8299-9c9c07a403ed/big.png?1518650092#center" alt="Telegram" width="200"/>
 
-Enfin, l'article décrit comment Telegram est devenu un outil important pour les protestations et les mouvements politiques dans le monde entier, permettant aux militants de communiquer et de s'organiser sans être surveillés par les autorités.
+L'auteur note également non sans sarcasme que les pays dans lesquels les serveurs de Telegram se trouvent ne sont pas réputés pour "se soucier de la vie privée" des utilisateurs. Ainsi, Telegram n'a pas chosit ces emplacements afin de brouiller les pistes en matière de sécurité et de confidentialité mais pour couvrir une grande zone géographique, se rappochant de ses utilisateurs à l'instar des opérateurs internet.
+Par ailleurs, les communications classiques sur Telegram ne sont cryptées que durant leur transmission. Les données arrivent en clair sur le serveur donc de plus en plus de de services de renseignements s'interessent aux données décryptées stockées sur les serveurs, ce qui de rendra de plus en plus difficile de croire que Telegram soit impermeable aux oreilles externes.
 
-L'article présente l'application de messagerie Telegram comme un bouc-émissaire facilitant les communications des groupes terroristes.
-
-Telegram est devenue la cible de la presse et de la classe politique, la qualifiant de messagerie prisée des djihadistes.
 
 
 # Copyleft
