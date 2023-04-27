@@ -75,6 +75,7 @@ Comme tout projet, le recueil d'informations et d'indicateurs est vital pour év
 
 Cependant, il faut être conscients que les metrics ne reflètent pas toujours la réalité car des bons ratings peuvent être achetés ou des robots peuvent télécharger une application.
 
+
 # Éthique
 
 <img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="200"/>
@@ -98,16 +99,12 @@ En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence d
 
 Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disponible dans le domaine public, d'y effectuer quelques modifications pour rendre ce logiciel propriétaire. Le copyleft, permet d'éviter cette appropriation du logiciel en garantissant la continuité du caractère libre de toutes les futures versions du logiciel. Le nom copyleft est en quelque sorte l'inverse du copyright qui restreint la liberté des utilisateurs, d'où son nom left (gauche) à l'inverse de right (droite). 
 
-Par ailleurs, il est intéressant de noter certains paradoxes:
-- le copyright permet de garantir de copyleft car ce dernier est inscrit dans les droits d'auteurs du logiciel. 
-- les licences de logiciels libres plus permissives comme les licences BSD ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
+> Par ailleurs, il est intéressant de noter deux paradoxes:
+> - le copyright permet de garantir de copyleft car le premier est nécessaire afin d'inscrire le second dans les droits d'auteurs du logiciel. 
+> - les licences de logiciels libres plus permissives comme les licences BSD ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
 
 
-
-
-***
-
-_ Recherche annexe des licences libres les plus courantes :_
+_Recherche annexe des licences libres les plus courantes :_
 
 * Licence publique générale GNU (GPL) : c'est la licence la plus utilisée pour les logiciels libres. Elle permet aux utilisateurs de copier, distribuer et modifier le logiciel tout en garantissant que les versions modifiées soient également libres et ouvertes.
 
@@ -120,7 +117,10 @@ _ Recherche annexe des licences libres les plus courantes :_
 * Licence BSD : cette licence est très permissive et permet aux utilisateurs de copier, distribuer et modifier le logiciel, y compris à des fins commerciales, sans garantir que les versions modifiées soient également libres et ouvertes.
 
 
+
+
 # Telegram
+
 
 # Copyleft
 
