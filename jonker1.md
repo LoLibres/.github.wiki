@@ -78,7 +78,7 @@ Cependant, il faut être conscients que les metrics ne reflètent pas toujours l
 
 # Éthique
 
-<img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="400" center="right"/>
+<img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="400"/>
 
 ## Qu'est ce que Copyleft ?
 
@@ -134,7 +134,7 @@ Ainsi, Telegram se mettrait « hors de portée des États », non seulement en s
 L'investigation de l'auteur mène à 5 data centers situés aux Etats-Unis, aux Pays-Bas et à Singapour, on parle ainsi d'infrastructure distribuée.
 Le serveur Telegram auquel un utilisateur sera connecté sera le datacenter le plus proche de sa position géographique.
 
-<img src="https://reflets.info/system/images/attachments/1cfd4ff5-1452-4982-8299-9c9c07a403ed/big.png?1518650092#center" alt="Telegram" width="200"/>
+<img src="https://reflets.info/system/images/attachments/1cfd4ff5-1452-4982-8299-9c9c07a403ed/big.png?1518650092#center" alt="Telegram" width="400" align="center"/>
 
 L'auteur note également non sans sarcasme que les pays dans lesquels les serveurs de Telegram se trouvent ne sont pas réputés pour "se soucier de la vie privée" des utilisateurs. Ainsi, Telegram n'a pas chosit ces emplacements afin de brouiller les pistes en matière de sécurité et de confidentialité mais pour couvrir une grande zone géographique, se rappochant de ses utilisateurs à l'instar des opérateurs internet.
 Par ailleurs, les communications classiques sur Telegram ne sont cryptées que durant leur transmission. Les données arrivent en clair sur le serveur donc de plus en plus de de services de renseignements s'interessent aux données décryptées stockées sur les serveurs, ce qui de rendra de plus en plus difficile de croire que Telegram soit impermeable aux oreilles externes.
