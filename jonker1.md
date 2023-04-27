@@ -77,16 +77,37 @@ Cependant, il faut être conscients que les metrics ne reflètent pas toujours l
 
 # Éthique
 
-## Qu'est ce que Copyleft ? // Draft
+<img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="200"/>
+
+## Qu'est ce que Copyleft ?
+
+Avant d'aborder la notion de copyleft, il est important de caractériser la notion de logiciel libre et de bien distinguer la notion de gratuité et de liberté. Un logiciel libre est un programme informatique dont le code source est disponible et peut être executé, copié, distribué, étudié ou modifié librement par l'utilisateur en respectant certaines conditions énoncées dans sa licence. La gratuité n'est pas un des critère définissant un logiciel libre.
+
+Ces 4 critères sont essentiels afin de caractériser un logiciel libre:
+* La liberté d'utiliser le logiciel, pour n'importe quelle fin.
+* La liberté d'étudier le fonctionnement du logiciel, et de l'adapter à ses besoins.
+* La liberté de redistribuer des copies du logiciel à d'autres personnes.
+* La liberté d'améliorer le logiciel, et de distribuer ces améliorations au public.
+
+
+Le copyleft, est une des règles de distribution de logiciels libres qui garantit qu'aucune restriction n'est ajoutée lors de la redistribution du programmel. Il s'agit donc d'une clause de la licence d'un logiciel libre qui protégent les libertés fondamentales. La GNU GPL par exemple, est l'une des licences de logiciels libres les plus connues et elle contient une clause de copyleft.
 
 Copyleft est une méthode de protection des libertés des utilisateurs de logiciels libres, en garantissant que ces libertés sont maintenues pour toutes les versions modifiées et distribuées ultérieurement. C'est un méthode moins restrictive que les alternatives aux logiciels propriétaires.
 
 En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence de Copyleft pour protéger son œuvre, qui permettra à d'autres de l'utiliser, de la modifier et de la redistribuer tout en s'assurant que les versions modifiées restent également ouvertes et libres.
 
-Les licences GNU et MIT sont les plus couramment utilisées dans les logiciels libres.
+Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disponible dans le domaine public, d'y effectuer quelques modifications pour rendre ce logiciel propriétaire. Le copyleft, permet d'éviter cette appropriation du logiciel en garantissant la continuité du caractère libre de toutes les futures versions du logiciel. Le nom copyleft est en quelque sorte l'inverse du copyright qui restreint la liberté des utilisateurs, d'où son nom left (gauche) à l'inverse de right (droite). 
 
-Recherche parallèle:
-Les licences libres les plus courantes :
+Par ailleurs, il est intéressant de noter certains paradoxes:
+- le copyright permet de garantir de copyleft car ce dernier est inscrit dans les droits d'auteurs du logiciel. 
+- les licences de logiciels libres plus permissives comme les licences BSD ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
+
+
+
+
+***
+
+_ Recherche annexe des licences libres les plus courantes :_
 
 * Licence publique générale GNU (GPL) : c'est la licence la plus utilisée pour les logiciels libres. Elle permet aux utilisateurs de copier, distribuer et modifier le logiciel tout en garantissant que les versions modifiées soient également libres et ouvertes.
 
@@ -105,3 +126,5 @@ Les licences libres les plus courantes :
 
 ![record](https://user-images.githubusercontent.com/73788308/233922686-177d8e73-8f2e-4182-8a31-e6b133b3bd15.png)
 
+
+***
