@@ -78,7 +78,7 @@ Cependant, il faut être conscients que les metrics ne reflètent pas toujours l
 
 # Éthique
 
-<img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="200"/>
+<img src="https://user-images.githubusercontent.com/73788308/234856114-3e3b433f-8e42-4de4-bdcf-34a4819dd4a0.png" alt="copyleft" width="400" center="right"/>
 
 ## Qu'est ce que Copyleft ?
 
