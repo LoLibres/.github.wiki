@@ -125,7 +125,7 @@ _Recherche annexe des licences libres les plus courantes :_
 
 ## Le monde selon Telegram
 
-[Lien vers l'article](https://reflets.info/articles/le-monde-selon-telegram) _daté du 6 octobre 2016_
+[Lien vers l'article](https://reflets.info/articles/le-monde-selon-telegram) _sur reflets.info daté du 6 octobre 2016_
 
 Telegram est devenu une alternative populaire à WhatsApp et à d'autres applications de messagerie en raison de sa sécurité et de son chiffrement.
 L'auteur de cet article vérifie minitieusement les propos d'un développeur d'instagram, qui expliquait la nature décentralisée de infrastucture de l'application de messagerie «répartie sur plusieurs points de la planète, pour des raisons de vitesse et de sécurité ».
