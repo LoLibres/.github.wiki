@@ -5,3 +5,4 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 # Telegram 2023
 
 - [fgallaire](fgallaire#telegram)
+- [jonker1](jonker1#telegram)
