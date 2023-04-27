@@ -1,6 +1,6 @@
 # FOSDEM 23
 
-![](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
+![fosdem2023](https://www.gentoo.org/assets/img/news/2023/logo-fosdem-2023.png)
 
 ## Construire une entreprise évolutive basée sur OSS
 
