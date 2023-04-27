@@ -100,7 +100,7 @@ En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence d
 Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disponible dans le domaine public, d'y effectuer quelques modifications pour rendre ce logiciel propriétaire. Le copyleft, permet d'éviter cette appropriation du logiciel en garantissant la continuité du caractère libre de toutes les futures versions du logiciel. Le nom copyleft est en quelque sorte l'inverse du copyright qui restreint la liberté des utilisateurs, d'où son nom left (gauche) à l'inverse de right (droite). 
 
 > Par ailleurs, il est intéressant de noter deux paradoxes:
-> - le copyright permet de garantir de copyleft car le premier est nécessaire afin d'inscrire le second dans les droits d'auteurs du logiciel. 
+> - le copyright permet d'implémenter le copyleft car le premier est nécessaire afin d'inscrire le second dans les droits d'auteurs du logiciel. 
 > - les licences de logiciels libres plus permissives comme les licences BSD ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
 
 
@@ -119,7 +119,24 @@ _Recherche annexe des licences libres les plus courantes :_
 
 
 
-# Telegram
+# Telegram // Draft
+
+## Le monde selon Telegram (ou Telegram selon le Monde)
+
+[Lien vers l'article](https://reflets.info/articles/le-monde-selon-telegram) _daté du 6 octobre 2016_
+
+Telegram est devenu une alternative populaire à WhatsApp et à d'autres applications de messagerie en raison de sa sécurité et de son chiffrement.
+L'article examine les controverses entourant Telegram, notamment son utilisation par des groupes terroristes pour communiquer et planifier des attaques.  Telegram a travaillé pour lutter contre l'utilisation abusive de sa plateforme par des groupes extrémistes, mais que cela reste un défi.
+
+L'article "Le monde selon Telegram" décrit comment l'application de messagerie instantanée Telegram a gagné en popularité ces dernières années en tant qu'alternative à WhatsApp, Facebook Messenger et d'autres applications de messagerie. L'article explore également certaines des caractéristiques de Telegram qui attirent les utilisateurs, telles que la sécurité et la confidentialité des données, ainsi que la capacité de créer des groupes et des chaînes pour partager des informations et des contenus avec un public plus large.
+
+L'article aborde également les préoccupations liées à Telegram, notamment sa réputation de plateforme utilisée par les extrémistes et les criminels pour communiquer en toute sécurité. L'article examine également les mesures prises par Telegram pour lutter contre l'utilisation abusive de la plateforme, telles que la suppression de contenus illégaux et la coopération avec les autorités.
+
+Enfin, l'article décrit comment Telegram est devenu un outil important pour les protestations et les mouvements politiques dans le monde entier, permettant aux militants de communiquer et de s'organiser sans être surveillés par les autorités.
+
+L'article présente l'application de messagerie Telegram comme un bouc-émissaire facilitant les communications des groupes terroristes.
+
+Telegram est devenue la cible de la presse et de la classe politique, la qualifiant de messagerie prisée des djihadistes.
 
 
 # Copyleft
