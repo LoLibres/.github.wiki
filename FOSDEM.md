@@ -7,7 +7,7 @@ Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut 
 # FOSDEM 2023
 
 - [fgallaire](fgallaire#fosdem-2023)
-- [jonker1](jonker1#FOSDEM)
+- [jonker1](jonker1#FOSDEM 23)
 - [Gorphe](https://github.com/LoLibres/.github/wiki/Gorphe)
 - [Rina](https://github.com/LoLibres/.github/wiki/Rina)
 - [Clara](https://github.com/LoLibres/.github/wiki/Clara)
