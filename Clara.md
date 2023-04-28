@@ -1,6 +1,6 @@
 [$ pandoc OpenSourceWon.md -o OpenSourceWon.pdf $ pandoc Copyleft.md -o Copyleft.doc]($ pandoc OpenSourceWon.md -o OpenSourceWon.pdf $ pandoc Copyleft.md -o Copyleft.doc)
 
-# L'UTILISATION DES LOGICIELS LIBRES PAR LA NASA 
+# L'utilisation des logiciels libres par la NASA  
 
 ## Les objectifs majeurs de la NASA
 
@@ -47,3 +47,11 @@ Ces droits se manifestent de plusieurs façons :
 ## Les bienfaits des logiciels libres 
 
 En outre, cet article relate les bienfaits du logiciel libre. D’une part, il estime que les utilisateurs n’ont pas à craindre la distribution des fournisseurs de programme ou une quelconque concurrence entre programmateurs. En outre, cette utilisation du logiciel libre permet à ce dernier de bénéficier d’une évolution rapide selon le mode dit « Lamarckien ». De plus, il est question de la robustesse et de la stabilité des logiciels libres engendrées par la multitude d’utilisateurs qui ont la capacité de résoudre les bugs.
+
+# Terrorisme : am, stram, gram, pic et pic et Telegram 
+
+A COMPLETER
+
+# Copyleft
+![image](https://user-images.githubusercontent.com/123068068/235261327-a2c1d4b3-061f-48ca-a14e-63a08c1091d5.png)
+
