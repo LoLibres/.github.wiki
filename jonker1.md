@@ -97,7 +97,7 @@ Copyleft est une méthode de protection des libertés des utilisateurs de logici
 
 En pratique, cela signifie qu'un créateur peut choisir d'utiliser une licence de Copyleft pour protéger son œuvre, qui permettra à d'autres de l'utiliser, de la modifier et de la redistribuer tout en s'assurant que les versions modifiées restent également ouvertes et libres.
 
-Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disponible dans le domaine public, d'y effectuer quelques modifications pour rendre ce logiciel propriétaire. Le copyleft, permet d'éviter cette appropriation du logiciel en garantissant la continuité du caractère libre de toutes les futures versions du logiciel. Le nom copyleft est en quelque sorte l'inverse du copyright qui restreint la liberté des utilisateurs, d'où son nom left (gauche) à l'inverse de right (droite). 
+Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disponible dans le domaine public, d'y effectuer quelques modifications pour rendre ce logiciel propriétaire. Le copyleft, permet d'éviter ainsi cette appropriation du logiciel en garantissant la continuité du caractère libre de toutes les futures versions. Le nom copyleft s'oppose au copyright qui restreint la liberté des utilisateurs, d'où son nom left (gauche) à l'inverse de right (droite). 
 
 > Par ailleurs, il est intéressant de noter deux paradoxes:
 > - le copyright permet d'implémenter le copyleft car le premier est nécessaire afin d'inscrire le second dans les droits d'auteurs du logiciel. 
