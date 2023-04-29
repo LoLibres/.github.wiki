@@ -137,7 +137,16 @@ Leur écriture respecte quelques règles:
 
 _commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : "Ethique des logiciels libres", Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003_
 
-Le concept de "LOGICIEL" (software) a été développé pour signifier les parties modifiables donc programmables d'un ordinateur en comparaison au non modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme métaphore de l'acquis. 
+Le concept de "logiciel" (software) a été développé pour signifier les parties modifiables (donc programmables) d'une machine (donc d'un ordinateur) en comparaison au non-modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme essence immatérielle métaphore du comportement acquis en opposition à l'inné.
+ 
+Avec la numérisation massive de la société ces trente dernières années et avec l'accélération croissante de cette numérisation avec les mises en réseau, le droit commercial s'est adapté en appliquant la propriété intellectuelle aux logiciels. 
+
+_NB 1: Il est intéressant d'ailleurs de noter en aparté ici, que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large._
+
+_NB 2: dans le droit Américain, pays de common law, la notion de copyright est équivalente à la notion de droit d'auteur utilisé dans le droit Français _
+
+https://www.murielle-cahen.com/publications/logiciel-auteur.asp
+
 
 
 # TELEGRAM
