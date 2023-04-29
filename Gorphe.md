@@ -143,12 +143,14 @@ Avec la numérisation massive de la société ces trente dernières années et a
 
 **NB 1: Il est intéressant d'ailleurs de noter en aparté ici, que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.**
 
-**NB 2: dans le droit Américain, pays de common law, la notion de copyright est équivalente à la notion de droit d'auteur utilisé dans le droit Français.**
+**NB 2: dans le droit Américain, pays de common law, la notion de copyright est utilisée comme équivalente à la notion de droit d'auteur utilisé dans les pays de droit civil comme la France. Néanmoins, ces notions ne sont pas similaires. Le copyright relève plus d’une logique économique et accorde un [droit moral](https://fr.wikipedia.org/wiki/Droit_moral) restreint, là où le [droit d'auteur](https://fr.wikipedia.org/wiki/Droit_d%27auteur) assure un droit moral fort en s'appuyant sur [le lien entre l'auteur et son œuvre](https://fr.wikipedia.org/wiki/Droit_d%27auteur#Fondements_philosophiques).**
 
-**Source complémentaire:**
-**(1) https://cpl.thalesgroup.com/fr/software-monetization/protecting-software-intellectual-property**
-**(2) https://www.murielle-cahen.com/publications/logiciel-auteur.asp**
+**Sources complémentaires:**
+**https://cpl.thalesgroup.com/fr/software-monetization/protecting-software-intellectual-property**
 
+**https://www.murielle-cahen.com/publications/logiciel-auteur.asp**
+
+**https://fr.wikipedia.org/wiki/Copyright**
 
 
 # TELEGRAM
