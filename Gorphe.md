@@ -141,7 +141,13 @@ Le concept de "logiciel" (software) a été développé pour signifier les parti
  
 Avec la numérisation massive de la société ces trente dernières années et avec l'accélération croissante de cette numérisation avec les mises en réseau, le droit commercial s'est adapté en appliquant la propriété intellectuelle aux logiciels. 
 
-**NB 1:** La propriété intellectuelle est de 4 types dans les lois en vigueur dans les pays et organisations internationales : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales. La place de la propriété intellectuelle du "logiciel" entre ces 4 types varie donc en fonction du pays, de la culture, et du droit considéré. 
+Les hypothèses sous-jacentes qui justifient ce chapitre du texte sont que: 
+
+(1) la numérisation massive de nos sociétés génère une quantité exponentielle et bientôt incommensurable de programmes informatiques de plus en plus enchevêtrés, entre lesquels la distinction en terme de droit économique et moral et donc de propriété intellectuelle va devenir infiniment complexe et compliquée et va finir par perdre son sens, 
+
+(2) toute tentative vaine de résistance à cette complexification inexorable est le fait d'agents économiques privilégiés soucieux du fonctionnement financier du système au bénéfice d'un nombre limité de propriétaires actuels, et ne se fait encore qu'au détriment de la qualité des programmes informatiques et donc des utilisateurs.   
+
+**NOTA BENE:** La propriété intellectuelle est de 4 types dans les lois en vigueur dans les pays et organisations internationales : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales. La place de la propriété intellectuelle du "logiciel" entre ces 4 types varie donc en fonction du pays, de la culture, et du droit considéré. 
 Il est intéressant d'ailleurs de noter que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.
 
 Dans le droit Américain, pays de common law, la notion de copyright est utilisée comme équivalente à la notion de droit d'auteur utilisé dans les pays de droit civil comme la France. Néanmoins, ces notions ne sont pas similaires. Le copyright relève plus d’une logique économique et accorde un [droit moral](https://fr.wikipedia.org/wiki/Droit_moral) restreint, là où le [droit d'auteur](https://fr.wikipedia.org/wiki/Droit_d%27auteur) assure un droit moral fort en s'appuyant sur [le lien entre l'auteur et son œuvre](https://fr.wikipedia.org/wiki/Droit_d%27auteur#Fondements_philosophiques).
