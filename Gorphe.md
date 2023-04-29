@@ -139,14 +139,15 @@ _commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre e
 
 Le concept de "logiciel" (software) a été développé pour signifier les parties modifiables (donc programmables) d'une machine (donc d'un ordinateur) en comparaison au non-modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme essence immatérielle métaphore du comportement acquis en opposition à l'inné.
  
-Avec la numérisation massive de la société ces trente dernières années et avec l'accélération croissante de cette numérisation avec les mises en réseau, le droit commercial s'est adapté en appliquant la propriété intellectuelle aux logiciels. 
+Avec la numérisation massive de la société ces trente dernières années et avec l'accélération croissante de cette numérisation avec les mises en réseau, le droit commercial s'est adapté en appliquant la propriété intellectuelle aux logiciels. Cette propriété intellectuelle est de 4 types dans la loi : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales (1).
 
-_NB 1: Il est intéressant d'ailleurs de noter en aparté ici, que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.
+**NB 1: Il est intéressant d'ailleurs de noter en aparté ici, que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.**
 
-NB 2: dans le droit Américain, pays de common law, la notion de copyright est équivalente à la notion de droit d'auteur utilisé dans le droit Français
+**NB 2: dans le droit Américain, pays de common law, la notion de copyright est équivalente à la notion de droit d'auteur utilisé dans le droit Français.**
 
-Source complémentaire:
-https://www.murielle-cahen.com/publications/logiciel-auteur.asp_
+**Source complémentaire:**
+**(1) https://cpl.thalesgroup.com/fr/software-monetization/protecting-software-intellectual-property**
+**(2) https://www.murielle-cahen.com/publications/logiciel-auteur.asp**
 
 
 
