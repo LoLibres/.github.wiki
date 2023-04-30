@@ -163,6 +163,10 @@ Dans le droit Américain, pays de common law, la notion de copyright est utilis�
 
 # TELEGRAM Censure : [2018, une année noire pour les libertés](https://reflets.info/articles/censure-2018-une-annee-noire-pour-les-libertes)
 
+## Après Google, Amazon interdit le domain fronting
+
+D'après Wikipedia: 
+Le domain fronting (utilisation de [domaine-écran](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-1), [écran de domaines](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-2) ou [façade de domaine](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-3) en français) est une technique qui permet de contourner la [censure d'Internet](https://fr.wikipedia.org/wiki/Censure_d%27Internet) en dissimulant la véritable destination d'une connexion. Fonctionnant au niveau de la [couche application](https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet#Couches_TCP/IP), cette technique permet à un utilisateur de se connecter par [HTTPS](https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure) à un service interdit, tout en paraissant communiquer avec un site différent[4](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-4).
 
 
 # COPYLEFT
