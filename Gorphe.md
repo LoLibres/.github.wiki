@@ -133,9 +133,9 @@ Leur écriture respecte quelques règles:
 
 4.[Understand Legacy Code](https://understandlegacycode.com/blog/where-to-put-documentation/)
 
-# ETHIQUE : La propriété logicielle, le paradoxe théorique
+# ETHIQUE : [La propriété logicielle, le paradoxe théorique](https://dl.flext.net/Ethique_des_Logiciels_Libres.pdf)
 
-_commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : "Ethique des logiciels libres", Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003_
+_commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : [Ethique des logiciels libres](https://dl.flext.net/Ethique_des_Logiciels_Libres.pdf), Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003_
 
 Le concept de "logiciel" (software) a été développé pour signifier les parties modifiables (donc programmables) d'une machine (donc d'un ordinateur) en comparaison au non-modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme essence immatérielle métaphore du comportement acquis en opposition à l'inné.
  
