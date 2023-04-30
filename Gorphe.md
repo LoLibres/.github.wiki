@@ -137,6 +137,8 @@ Leur écriture respecte quelques règles:
 
 _commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : [Ethique des logiciels libres](https://dl.flext.net/Ethique_des_Logiciels_Libres.pdf), Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003_
 
+# Synthèse
+
 Le concept de "logiciel" (software) a été développé pour signifier les parties modifiables (donc programmables) d'une machine (donc d'un ordinateur) en comparaison au non-modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme essence immatérielle métaphore du comportement acquis en opposition à l'inné.
  
 Avec la numérisation massive de la société ces trente dernières années et avec l'accélération croissante de cette numérisation avec les mises en réseau, le droit commercial s'est adapté en appliquant la propriété intellectuelle aux logiciels. 
@@ -147,7 +149,9 @@ Les hypothèses sous-jacentes qui justifient ce chapitre du texte sont que:
 
 (2) toute tentative vaine de résistance à cette complexification inexorable est le fait d'agents économiques privilégiés soucieux du fonctionnement financier du système au bénéfice d'un nombre limité de propriétaires actuels, et se fait au détriment de la qualité des programmes informatiques et donc des utilisateurs.   
 
-**NOTA BENE:** La propriété intellectuelle est de 4 types dans les lois en vigueur dans les pays et organisations internationales : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales. La place de la propriété intellectuelle du "logiciel" entre ces 4 types varie donc en fonction du pays, de la culture, et du droit considéré. 
+# Nota Bene
+
+La propriété intellectuelle est de 4 types dans les lois en vigueur dans les pays et organisations internationales : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales. La place de la propriété intellectuelle du "logiciel" entre ces 4 types varie donc en fonction du pays, de la culture, et du droit considéré. 
 Il est intéressant d'ailleurs de noter que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.
 
 Dans le droit Américain, pays de common law, la notion de copyright est utilisée comme équivalente à la notion de droit d'auteur utilisé dans les pays de droit civil comme la France. Néanmoins, ces notions ne sont pas similaires. Le copyright relève plus d’une logique économique et accorde un [droit moral](https://fr.wikipedia.org/wiki/Droit_moral) restreint, là où le [droit d'auteur](https://fr.wikipedia.org/wiki/Droit_d%27auteur) assure un droit moral fort en s'appuyant sur [le lien entre l'auteur et son œuvre](https://fr.wikipedia.org/wiki/Droit_d%27auteur#Fondements_philosophiques).
@@ -163,7 +167,9 @@ Dans le droit Américain, pays de common law, la notion de copyright est utilis�
 
 # TELEGRAM Censure : [2018, une année noire pour les libertés](https://reflets.info/articles/censure-2018-une-annee-noire-pour-les-libertes)
 
-## Après Google, Amazon interdit le domain fronting
+Après Google, Amazon interdit le domain fronting
+
+## Pour comprendre
 
 [Domain Fronting](https://fr.wikipedia.org/wiki/Domain_fronting)
 D'après Wikipedia: 
@@ -172,6 +178,7 @@ Le domain fronting (utilisation de [domaine-écran](https://fr.wikipedia.org/wik
 [Souq.com](https://en.wikipedia.org/wiki/Souq_(company))
 Souq dot com est la plus grande plateforme de commerce en ligne du monde arabe, rachetée par Amazon en 2017 et est devenue [Amazon.eg](https://www.amazon.eg)
 
+## Synthèse
 
 # COPYLEFT
 
