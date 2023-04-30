@@ -171,14 +171,16 @@ Après Google, Amazon interdit le domain fronting
 
 ## Pour comprendre
 
-[Domain Fronting](https://fr.wikipedia.org/wiki/Domain_fronting)
-D'après Wikipedia: 
-Le domain fronting (utilisation de [domaine-écran](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-1), [écran de domaines](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-2) ou [façade de domaine](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-3) en français) est une technique qui permet de contourner la [censure d'Internet](https://fr.wikipedia.org/wiki/Censure_d%27Internet) en dissimulant la véritable destination d'une connexion. Fonctionnant au niveau de la [couche application](https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet#Couches_TCP/IP), cette technique permet à un utilisateur de se connecter par [HTTPS](https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure) à un service interdit, tout en paraissant communiquer avec un site différent.
+[Domain Fronting](https://fr.wikipedia.org/wiki/Domain_fronting) : le domain fronting (utilisation de [domaine-écran](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-1), [écran de domaines](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-2) ou [façade de domaine](https://fr.wikipedia.org/wiki/Domain_fronting#cite_note-3) en français) est une technique qui permet de contourner la [censure d'Internet](https://fr.wikipedia.org/wiki/Censure_d%27Internet) en dissimulant la véritable destination d'une connexion. Fonctionnant au niveau de la [couche application](https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet#Couches_TCP/IP), cette technique permet à un utilisateur de se connecter par [HTTPS](https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure) à un service interdit, tout en paraissant communiquer avec un site différent.
 
-[Souq.com](https://en.wikipedia.org/wiki/Souq_(company))
-Souq dot com est la plus grande plateforme de commerce en ligne du monde arabe, rachetée par Amazon en 2017 et est devenue [Amazon.eg](https://www.amazon.eg)
+[Souq.com](https://en.wikipedia.org/wiki/Souq_(company)) : la plus grande plateforme de commerce en ligne du monde arabe, rachetée par Amazon en 2017, devenue [Amazon.eg](https://www.amazon.eg).
+
+[SIGNAL et le chiffrement](https://www.developpez.com/actu/338110/Signal-les-responsables-de-l-application-de-messagerie-affirment-qu-ils-ne-feront-aucun-compromis-sur-le-chiffrement-alors-que-de-nombreux-gouvernements-critiquent-le-chiffrement/)
 
 ## Synthèse
+
+Les applications de messagerie possédant un protocole de chiffrement élevé (comme TELEGRAM ou SIGNAL par exemple), posent un problème potentiel de sécurité aux états et aux services de renseignements qui ne peuvent accéder aux contenus en absence de coopération de l'entreprise éditrice de l'application. Plusieurs pays (Russie, Egypte, Émirats arabes unis, Qatar, etc) refusent tout compromis au nom de la liberté, et ont choisi de bloquer l'application SIGNAL ne coopérant pas avec les autorités. 
+La méthode utilisée par SIGNAL pour contourner cette censure reposait en 2018 sur le domain fronting, qui consiste à se faire passer pour une application autorisée en utilisant un subterfuge de nom de domaine.  
 
 # COPYLEFT
 
