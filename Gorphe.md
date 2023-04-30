@@ -1,7 +1,7 @@
 _Atelier de recherches encadrées 2022-2023: FOSDEM 2023_
 
 
-# FOSDEM : Documentation continue de votre code python
+# FOSDEM : [Documentation continue de votre code python](https://fosdem.org/2023/schedule/event/python_continuous_documentation/) 
 
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
