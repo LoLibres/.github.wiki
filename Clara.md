@@ -50,7 +50,17 @@ En outre, cet article relate les bienfaits du logiciel libre. D’une part, il e
 
 # Terrorisme : am, stram, gram, pic et pic et Telegram 
 
-A COMPLETER
+## Telegram, une messagerie crytpée 
+
+C'est un outil de communication, pour être plus précie une messagerie cryptée qui laisse la possibilité à des interlocuteurs de chiffrer leurs conversations; qui ne peuvent être déchiffrées par l'application elle-même, sauf évidemment dans le cas d'une cassure dans son protocole de sécurisation. 
+
+## Telegram et le terrorisme 
+
+L'un des auteurs de l'attentat de St-Etienne-du-Rouvray aurait fréquenté une chaine privée, c'est-à-dire une chaine accessible uniquement grâce à un lien d'invitation et dans laquelle il aurait décrit l'attentat à venir.
+
+## Telegram et opportunisme politique 
+
+Telegram est une messagerie cryptée, qui a fait parler d'elle depuis l'assassinat d'un prêtre à St-Etienne-du-Rouvray. En effet, certains la considère comme taillée "sur mesure pour les terroristes". Toutefois ce nouvel engouement médiatique pour Telegram conduirait à un certain opportunisme politique de la part du minsitre de l'Intérieur dans la mesure où un projet anti-chiffrement a été préparé à l'échelle européenne, dans le but "d'armer véritablement nos démocraties sur la question du chiffrement". En outre, il semlerait qu'il ne pourrait admettre l'échec de ses services de renseignement dans ce sombre attentat.
 
 # Copyleft
 ![image](https://user-images.githubusercontent.com/123068068/235261327-a2c1d4b3-061f-48ca-a14e-63a08c1091d5.png)
