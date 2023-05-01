@@ -137,7 +137,7 @@ Leur écriture respecte quelques règles:
 
 _commentaire de l' article issu de "l'anarchisme triomphant: le logiciel libre et la mort du copyright", in : [Ethique des logiciels libres](https://dl.flext.net/Ethique_des_Logiciels_Libres.pdf), Richard M. Stallman & Eben Moglen, traduction Française : Pierre-Yves Gibello. @Eben Moglen, 2003_
 
-# Synthèse
+## Synthèse
 
 Le concept de "logiciel" (software) a été développé pour signifier les parties modifiables (donc programmables) d'une machine (donc d'un ordinateur) en comparaison au non-modifiable devenu le "matériel" (hardware). Le concept de logiciel est devenu pour l'informatique l'expression du comportement des machines, et est rentré symboliquement dans la culture générale occidentale comme essence immatérielle métaphore du comportement acquis en opposition à l'inné.
  
@@ -149,7 +149,7 @@ Les hypothèses sous-jacentes qui justifient ce chapitre du texte sont que:
 
 (2) toute tentative vaine de résistance à cette complexification inexorable est le fait d'agents économiques privilégiés soucieux du fonctionnement financier du système au bénéfice d'un nombre limité de propriétaires actuels, et se fait au détriment de la qualité des programmes informatiques et donc des utilisateurs.   
 
-# Nota Bene
+## Nota Bene
 
 La propriété intellectuelle est de 4 types dans les lois en vigueur dans les pays et organisations internationales : le brevet, le droit d'auteur, les secrets commerciaux, les marques commerciales. La place de la propriété intellectuelle du "logiciel" entre ces 4 types varie donc en fonction du pays, de la culture, et du droit considéré. 
 Il est intéressant d'ailleurs de noter que le droit Français est l'un des seuls à utiliser le terme de "logiciel". la plupart des autres pays comme les Etats-Unis, le Japon, etc, utilisent dans les textes le terme de programme "informatique". La traduction Française de ce texte a donc suivi le concept Francisé, là où le texte originel faisait sans doute référence au concept dans le droit Américain et donc celui de programme informatique avec un sens plus large.
