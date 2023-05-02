@@ -1,4 +1,7 @@
 # Alliance européenne pour les données, la périphérie et le cloud
+## __Qu'est ce que c'est ?__
+
+L'alliance de l'UE pour les données, la périphérie et le cloud est une initiative de l'Union européenne visant à promouvoir la collaboration entre les États membres, les entreprises et les experts pour développer des infrastructures cloud et de périphérie de nouvelle génération en Europe. L'objectif est de fournir des services cloud et de périphérie sécurisés, interopérables et durables pour les secteurs public et privé, conformes aux normes européennes et internationales, ainsi que de renforcer l'industrie numérique de l'UE. Cette initiative est soutenue par un plan d'investissement ambitieux de 10 milliards d'euros rassemblant des efforts privés, notionnels et européens.
 
 ## Mise en place de l'alliance de l'UE pour les données, la périphérie et le cloud
 
