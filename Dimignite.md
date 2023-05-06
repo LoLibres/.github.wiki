@@ -27,3 +27,15 @@ Git est également un logiciel intéressant. Il fonctionne grâce à une structu
  
 ### Calliope
 Calliope présente tout comme une playlist. Ce logiciel est collaboratif et la maintenance est facile à réaliser. Il est écrit en Python.
+Les playlists ne sont pas représenté comme des listes mais comme une suite d'éléments. On peut ainsi mélanger les playlists, les trier ou encore récupérer le premier élément. 
+Mais pour être plus efficace, on voudrait qu'un algorithme puisse faire des playlists automatiquement. 
+
+#### L'algorithme de création des playlists
+Un algorithme pour créer des playlists repose sur un objectif simple : à partir d'une grande playlist -l'ensemble des musiques disponibles- créer une ou des playlists plus petites.
+Trois éléments sont essentiels : 
+
++ La date de la musique, ou plutôt la date de la découverte de la musique par l'utilisateur. Calliope utilise pour cela pylistenbrainz, un programme écrit en python.
+
+- Les informations propre à la musique. Cela comprend l'artiste, le titre ou le nom de l'album mais aussi l'url du document. Calliope utilise pour cela beets, un programme écrit en python.
+
+* La composition voulue. Cela peut être un pourcentage des titres de la playlist d'un certains genre, artiste ou album. Calliope utilise pour cela simpleai, un programme écrit en python.
