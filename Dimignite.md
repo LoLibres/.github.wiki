@@ -19,4 +19,8 @@ Spotify est une entreprise privée, elle donc donc pour objectif de baisser à m
 #### L'"anti-Spotify"
 Sam Thursfield a donc réfléchi à comment on pourrait inventer un logiciel qui serait l'exact opposé de Spotify. Il serait à but non-lucratif, mettrait les artistes avant en proposant de consulter leur site, les rémunèrerait grâce au financement participatif sur des plateformes comme Patreon. On pourrait également choisir où sont stockées les musiques, les télécharger et les partager. Sam Thursfield a donc commencer à tester des idées. 
 
- 
+#### Dynamicland
+L'idée de Dynamicland est que toute la pièce est un ordinateur. On peut écrire des programmes sur une feuille A4 et les utiliser en déplacent physiquement les feuilles. De plus il s'agit de d'un projet collaboratif. Cela semblent être de bons principes à suivre.
+
+#### Git
+Git est également un logiciel intéressant. Il fonctionne grâce à une structure arborescente, il permet de faire travailler beaucoup de personnes sur le même projet car il autorise la créations et utilisations imbriquée de multiples petits programmes écrits dans des langages informatique différents. 
