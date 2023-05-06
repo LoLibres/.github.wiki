@@ -59,7 +59,7 @@ En résumé, l'Alliance européenne pour les données, la périphérie et le clo
 
 Le travail de l'Alliance est facilité par la Direction Générale des Réseaux de Communication, du Contenu et de la Technologie (DG CONNECT) de la Commission européenne. Le travail opérationnel est piloté par un comité directeur nommé et des groupes de travail et équipes spéciales.
 
-##### Diverse domaines d'action
+##### Divers domaines d'action
 
 Les États membres de l'UE coopèrent avec l'Alliance pour développer des capacités de cloud et de périphérie de prochaine génération. Le secteur industriel, en particulier les entreprises de défense et d'aéronautique, est également impliqué dans l'initiative.
 Le paysage du cloud et de l'informatique de périphérie en Europe est défini par l'Alliance, avec une attention particulière portée à la souveraineté technique pour le cloud et la périphérie.
