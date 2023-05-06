@@ -9,7 +9,7 @@ Visio-conférence du 4 fevrier 2023
 
 [Lien a partir du calendrier fosdem](https://stream.fosdem.org/schedule/room/h1301_cornil)
 
-[Lien direct](https://stream.fosdem.org/h1301.m3u8)
+| Lien direct | [https://stream.fosdem.org/h1301.m3u8](https://stream.fosdem.org/h1301.m3u8) |
 
 Chat room : H.1301(cornil)
 
