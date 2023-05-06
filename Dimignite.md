@@ -15,3 +15,8 @@ La conférence est présenté par Sam Thursfield, un ingénieur logiciel vivant 
 
 #### Spotify 
 Spotify est une entreprise privée, elle donc donc pour objectif de baisser à maximum les coûts notamment la rémunération des artistes pour donner le plus possible d'argent aux actionnaires et investisseurs. L'application offre une utilisation assez passive à ses clients : lorsqu'on écoute un album, elle ajoute automatiquement des musiques une fois la fin de l'album atteinte. Elle utilise pour cela un algorithme ce qui à fini par avoir un impact sur la musique elle-même puisque les artistes ont adapté leur musique l'algorithme. Ainsi les longues introductions sont devenues rares car les 15 - 20 premières secondes sont les plus importante pour l'algorithme de Spotify.  
+  
+#### L'"anti-Spotify"
+Sam Thursfield a donc réfléchi à comment on pourrait inventer un logiciel qui serait l'exact opposé de Spotify. Il serait à but non-lucratif, mettrait les artistes avant en proposant de consulter leur site, les rémunèrerait grâce au financement participatif sur des plateformes comme Patreon. On pourrait également choisir où sont stockées les musiques, les télécharger et les partager. Sam Thursfield a donc commencer à tester des idées. 
+
+ 
