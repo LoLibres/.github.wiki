@@ -39,3 +39,5 @@ Trois éléments sont essentiels :
 - Les informations propre à la musique. Cela comprend l'artiste, le titre ou le nom de l'album mais aussi l'url du document. Calliope utilise pour cela beets, un programme écrit en python.
 
 * La composition voulue. Cela peut être un pourcentage des titres de la playlist d'un certains genre, artiste ou album. Calliope utilise pour cela simpleai, un programme écrit en python.
+
+# Éthique
