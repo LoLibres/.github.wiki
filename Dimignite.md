@@ -24,3 +24,6 @@ L'idée de Dynamicland est que toute la pièce est un ordinateur. On peut écrir
 
 #### Git
 Git est également un logiciel intéressant. Il fonctionne grâce à une structure arborescente, il permet de faire travailler beaucoup de personnes sur le même projet car il autorise la créations et utilisations imbriquée de multiples petits programmes écrits dans des langages informatique différents. 
+
+### Calliope
+Calliope présente tout comme une playlist. Ce logiciel est collaboratif et la maintenance est facile à réaliser. Il est écrit en Python.
