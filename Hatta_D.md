@@ -49,3 +49,18 @@ L'objectif de l'Alliance est de favoriser le développement et le déploiement d
 En résumé, l'Alliance européenne pour les données, la périphérie et le cloud est un groupe d'entreprises, de représentants des États membres et d'experts travaillant ensemble pour développer les capacités de cloud de prochaine génération pour les secteurs public et privé en Europe, afin de renforcer l'autonomie numérique de l'Europe et de stimuler la croissance économique et l'innovation.
 
 
+##### DG CONNECT
+
+Le travail de l'Alliance est facilité par la Direction Générale des Réseaux de Communication, du Contenu et de la Technologie (DG CONNECT) de la Commission européenne. Le travail opérationnel est piloté par un comité directeur nommé et des groupes de travail et équipes spéciales.
+
+#### Diverse domaines d'action
+
+Les États membres de l'UE coopèrent avec l'Alliance pour développer des capacités de cloud et de périphérie de prochaine génération. Le secteur industriel, en particulier les entreprises de défense et d'aéronautique, est également impliqué dans l'initiative.
+Le paysage du cloud et de l'informatique de périphérie en Europe est défini par l'Alliance, avec une attention particulière portée à la souveraineté technique pour le cloud et la périphérie.
+
+L'Alliance a identifié plusieurs domaines transversaux importants pour le développement de l'infrastructure de cloud et de périphérie en Europe, notamment la neutralité climatique et l'efficacité des ressources, la cybersécurité, l'interopérabilité et les services multi-fournisseurs.
+
+Elle a également  identifié des fondements technologiques importants pour le développement de l'infrastructure de cloud et de périphérie, notamment l'infrastructure de la périphérie et du centre de données, l'intégration réseau et la connectivité, et l'infrastructure de base de cloud et de périphérie.
+
+Enfin, Elle prévoit de fournir des services spécifiques au secteur, tels que des services d'infrastructures, des services de plateforme et des services d'applications et de données, pour répondre aux besoins spécifiques des différentes industries.
+
