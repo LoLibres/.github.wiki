@@ -41,3 +41,16 @@ Trois éléments sont essentiels :
 * La composition voulue. Cela peut être un pourcentage des titres de la playlist d'un certains genre, artiste ou album. Calliope utilise pour cela simpleai, un programme écrit en python.
 
 # Éthique
+
+## Logiciel libre
+
+On peut définir un logiciel comme libre s'il respect 4 principes : 
+
++ La liberté utiliser le logiciel et l'utiliser pour n'importe quel objectif. 
+
+- La liberté d'étudier le  fonctionnement du programme.
+ 
+* La liberté de partager et de dupliquer le programme.
+
++ La liberté de modifier et d'améliorer le logiciel et de partager ces modifications.
+
