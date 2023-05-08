@@ -165,7 +165,7 @@ Dans le droit Américain, pays de common law, la notion de copyright est utilis�
 **https://fr.wikipedia.org/wiki/Copyright**
 
 
-# TELEGRAM Censure : [2018, une année noire pour les libertés](https://reflets.info/articles/censure-2018-une-annee-noire-pour-les-libertes)
+# TELEGRAM [Censure : 2018, une année noire pour les libertés](https://reflets.info/articles/censure-2018-une-annee-noire-pour-les-libertes)
 
 Après Google, Amazon interdit le domain fronting
 
