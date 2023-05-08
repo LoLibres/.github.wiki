@@ -59,3 +59,4 @@ On peut définir un logiciel comme libre s'il respect 4 principes :
 Le copyleft a pour objectif de protéger des logiciels libre de la privatisation. En effet, un individu pourrait reprendre un logiciel libre y faire seulement quelques modifications et le présenter comme un logiciel propriétaire. Il permet donc à un logiciel libre et à ses différentes versions de rester libres. Un exemple de licence de copyleft est GNU GPL. 
 
 Le copyleft n'a pas pour vocation à supprimer le concept juridique de copyright, il s'appuie même dessus. En effet, un copyleft est un copyright mais avec des conditions. C'est conditions garantisse que le programme originel reste libre et que ses différentes versions aussi.
+![image](https://user-images.githubusercontent.com/111540503/236837492-90a05622-0512-47d4-ae3b-4a56a27959cd.png)
