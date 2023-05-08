@@ -173,7 +173,7 @@ Après Google, Amazon interdit le domain fronting
 
 Les applications de messagerie possédant un protocole de chiffrement élevé (comme TELEGRAM ou SIGNAL par exemple), posent un problème potentiel de sécurité aux états et aux services de renseignements qui ne peuvent accéder aux contenus en absence de coopération de l'entreprise éditrice de l'application. 
 
-Plusieurs pays (Russie, Egypte, Émirats arabes unis, Qatar, etc) refusent tout compromis au nom de la liberté, et plusieurs ont choisi de bloquer l'application SIGNAL ne coopérant pas avec les autorités.
+Plusieurs pays (Russie, Egypte, Émirats arabes unis, Qatar, etc) refusent tout compromis de "sécurité" au nom de la liberté, et plusieurs pays ont ainsi choisi de bloquer l'application SIGNAL ne coopérant pas avec les autorités.
  
 La méthode utilisée par SIGNAL pour contourner cette censure reposait en 2018 sur le domain fronting, qui consiste à se faire passer pour une application autorisée en utilisant un subterfuge de nom de domaine.  
 
