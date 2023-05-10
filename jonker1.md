@@ -101,7 +101,7 @@ Sans copyleft, rien n'empeche un individu de s'approprier un logiciel libre disp
 
 > Par ailleurs, il est intéressant de noter deux paradoxes:
 > - le copyright permet d'implémenter le copyleft car le premier est nécessaire afin d'inscrire le second dans les droits d'auteurs du logiciel. 
-> - les licences de logiciels libres plus permissives comme les licences BSD ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
+> - les licences de logiciels libres plus permissives comme les licences BSD ou MIT ne sont pas suffisamment contraignantes pour garantir la continuité du caratère libre du logiciel.
 
 
 _Recherche annexe des licences libres les plus courantes :_
@@ -114,7 +114,7 @@ _Recherche annexe des licences libres les plus courantes :_
 
 * Licence Creative Commons : il s'agit d'une famille de licences qui s'appliquent à toutes sortes de contenus créatifs, notamment les œuvres d'art, les textes et les vidéos. Ces licences permettent aux créateurs de définir les conditions d'utilisation de leur travail, allant de la simple attribution à l'utilisation non commerciale et à la modification.
 
-* Licence BSD : cette licence est très permissive et permet aux utilisateurs de copier, distribuer et modifier le logiciel, y compris à des fins commerciales, sans garantir que les versions modifiées soient également libres et ouvertes.
+* Licence BSD : cette licence est très permissive et permet aux utilisateurs de copier, distribuer et modifier le logiciel, y compris à des fins commerciales, sans garantir que les versions modifiées soient également libres et ouvertes. Seul un crédit à l’auteur est nécessaire.
 
 
 
@@ -128,7 +128,7 @@ _Recherche annexe des licences libres les plus courantes :_
 [Lien vers l'article](https://reflets.info/articles/le-monde-selon-telegram) _sur reflets.info daté du 6 octobre 2016_
 
 Telegram est devenu une alternative populaire à WhatsApp et à d'autres applications de messagerie en raison de sa sécurité et de son chiffrement.
-L'auteur de cet article vérifie minitieusement les propos d'un développeur d'instagram, qui expliquait la nature décentralisée de infrastucture de l'application de messagerie «répartie sur plusieurs points de la planète, pour des raisons de vitesse et de sécurité ».
+L'auteur de cet article vérifie minitieusement les propos d'un développeur de Telegram, qui expliquait la nature décentralisée de infrastucture de l'application de messagerie «répartie sur plusieurs points de la planète, pour des raisons de vitesse et de sécurité ».
 Ainsi, Telegram se mettrait « hors de portée des États », non seulement en s'abritant derrière une structure juridique complexe et par l'usage du chiffrement, mais aussi par le truchement d'une infrastructure distribuée.
 
 L'investigation de l'auteur mène à 5 data centers situés aux Etats-Unis, aux Pays-Bas et à Singapour, on parle ainsi d'infrastructure distribuée.
