@@ -149,6 +149,4 @@ Par ailleurs, les communications classiques sur Telegram ne sont cryptées que d
 
 ***
 
-pdf version >>> [jonker1 - MarkDown to PDF](https://github.com/LoLibres/.github/files/11347020/jonker1.md.-.Grip.pdf)
-
-
+pdf version >>> [jonker1.pdf](https://github.com/LoLibres/.github/files/11449581/jonker1.pdf)
