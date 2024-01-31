@@ -2,6 +2,8 @@
 [OpenSourceWon.pdf](https://github.com/LoLibres/.github/files/11260726/OpenSourceWon.pdf)
 [Copyleft.docx](https://github.com/LoLibres/.github/files/11260738/Copyleft.docx)
 
+# FOSDEM 2024
+
 # FOSDEM 2023
 
 ## [Winners and Losers in FOSS](https://fosdem.org/2023/schedule/event/foss_winners_losers)
