@@ -4,6 +4,10 @@ Chaque étudiant doit créer sa propre page du Wiki avec son nom d'utilisateur c
 
 Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut tout modifier. Vous veuillerez donc à ne pas modifier les pages ayant comme nom celui d'un autre utilisateur.
 
+# FOSDEM 2024
+
+- [fgallaire](fgallaire#fosdem-2024)
+
 # FOSDEM 2023
 
 - [fgallaire](fgallaire#fosdem-2023)
