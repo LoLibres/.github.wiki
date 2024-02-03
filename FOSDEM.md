@@ -7,7 +7,7 @@ Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut 
 # FOSDEM 2024
 
 - [fgallaire](fgallaire#fosdem-2024)
-- [4R3MY](https://github.com/4R3MY/4R3MY.wiki.git)
+- [4R3MY]
 
 # FOSDEM 2023
 
