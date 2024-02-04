@@ -29,3 +29,5 @@ Ces informations peuvent ensuite être transcrites dans le langage Python pour �
 #### Les fonctionnalités de Lea
 
 Lea fonctionne sur le modèle d'un _lancer de dé_ ou d'un jeu de _pile ou face_ : on programme ce dé en fonction des probabilités que l'on veut traiter. Par exemple, un dé peut tirer au sort le coupable selon les probabilités initiales : 1/10 pour Mrs White, 1/4 pour Mrs Peacock et le Professeur Plum, 4/10 pour le Colonel Mustard. La bibliothèque Matplotlib est intégré au programme, ce qui permet de voir les résultats sous forme d'histogrammes et, en cas de grand nombre de lancers, la fonction Lea.val() affiche les résultats obtenus. 
+
+Pour les problèmes plus complexes, comme celui de cette enquête policière, Lea permet aussi de manipuler les probabilités conditionnelles, et donc de définir des Booléens afin de pouvoir les mettre en place. Cela se fait en combinant les différents dés. 
