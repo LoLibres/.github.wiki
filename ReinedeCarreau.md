@@ -45,4 +45,4 @@ Si la présentation s'appuie sur un scénario ludique, une *murder party*, Pierr
 Cette conférence, initialement proposée par Fred Dixon et Steven Muegge, n'a été présentée que par ce dernier, son collègue étant absent. Steve Muegge est le directeur exécutif de "BigBlueButton", la plateforme dont il est question ici.
 
 #### "BigBlueButton", une introduction
-*BigBlueButton* est une plateforme de visioconférences utilisées pour construire des classes virtuelles : son objectif est de développer l'éducation à distance. Les cours en ligne y sont proposés dans plus de 55 langues et l'organisation compte plus de 150 développeurs ayant participé au projet.  
+*BigBlueButton* est une plateforme de visioconférences utilisées pour construire des classes virtuelles : son objectif est de développer l'éducation à distance. Les cours en ligne y sont proposés dans plus de 55 langues et l'organisation compte plus de 150 développeurs ayant participé au projet. 
