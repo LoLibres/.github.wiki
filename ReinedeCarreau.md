@@ -40,3 +40,9 @@ Lea sera également utile aux joueurs de RPG, s'il faut calculer ses chances de 
 Le traitement du scénario présenté ci-dessus se fait donc grâce à la combinaison des informations fournies. On construit un [réseau bayésien](https://fr.wikipedia.org/wiki/R%C3%A9seau_bay%C3%A9sien) pour déterminer les probabilité général puis, à partir d'une liste de preuves, on pose les conditions qui mènent au résultat final (par exemple : *Mrs White n'est pas venue à l'interrogatoire*, *Mrs Peacock est ivre*, *Le tueur est une femme*, ...)
 
 Si la présentation s'appuie sur un scénario ludique, une *murder party*, Pierre Denis rappelle le rôle que peut avoir le calcul de probabilités dans les affaires judiciaires réelles. En particulier, il rappelle le cas du bordereau de l'Affaire Dreyfus, qui s'est fondé sur un mauvais calcul de probabilités. 
+
+## Conférence 2 : "Building the world’s virtual classroom"
+Cette conférence, initialement proposée par Fred Dixon et Steven Muegge, n'a été présentée que par ce dernier, son collègue étant absent. Steve Muegge est le directeur exécutif de "BigBlueButton", la plateforme dont il est question ici.
+
+#### "BigBlueButton", une introduction
+*BigBlueButton* est une plateforme de visioconférences utilisées pour construire des classes virtuelles : son objectif est de développer l'éducation à distance. Les cours en ligne y sont proposés dans plus de 55 langues et l'organisation compte plus de 150 développeurs ayant participé au projet.  
