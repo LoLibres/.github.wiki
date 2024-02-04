@@ -24,6 +24,8 @@ Il cite ensuite deux autres solutions : renouveler régulièrement l'adresse IP 
 
 
 # FOSDEM 2024
+**/!\ En cours de rédaction**
+
 ## Construire une communauté Open Source un ami à la fois
 [Building an Open Source Community One Friend at a Time](https://fosdem.org/2024/schedule/event/fosdem-2024-2776-building-an-open-source-community-one-friend-at-a-time/)
 
