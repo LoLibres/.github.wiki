@@ -25,3 +25,5 @@ Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à 
 - *Si le Colonel Mustard est l'assassin, alors il y a 75% de chance que le Professeur Plum l'accuse, et 5% sinon.*
 
 Ces informations peuvent ensuite être transcrites dans le langage Python pour être exploitées par Lea.
+
+#### Les fonctionnalités de Lea
