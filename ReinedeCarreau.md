@@ -27,3 +27,5 @@ Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à 
 Ces informations peuvent ensuite être transcrites dans le langage Python pour être exploitées par Lea.
 
 #### Les fonctionnalités de Lea
+
+Lea fonctionne sur le modèle d'un _lancer de dé_ ou d'un jeu de _pile ou face_ : on programme ce dé en fonction des probabilités que l'on veut traiter. Par exemple, un dé peut tirer au sort le coupable selon les probabilités initiales : 1/10 pour Mrs White, 1/4 pour Mrs Peacock et le Professeur Plum, 4/10 pour le Colonel Mustard. La bibliothèque Matplotlib est intégré au programme, ce qui permet de voir les résultats sous forme d'histogrammes et, en cas de grand nombre de lancers, la fonction Lea.val() affiche les résultats obtenus. 
