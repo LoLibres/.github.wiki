@@ -31,3 +31,12 @@ Ces informations peuvent ensuite être transcrites dans le langage Python pour �
 Lea fonctionne sur le modèle d'un _lancer de dé_ ou d'un jeu de _pile ou face_ : on programme ce dé en fonction des probabilités que l'on veut traiter. Par exemple, un dé peut tirer au sort le coupable selon les probabilités initiales : 1/10 pour Mrs White, 1/4 pour Mrs Peacock et le Professeur Plum, 4/10 pour le Colonel Mustard. La bibliothèque Matplotlib est intégré au programme, ce qui permet de voir les résultats sous forme d'histogrammes et, en cas de grand nombre de lancers, la fonction Lea.val() affiche les résultats obtenus. 
 
 Pour les problèmes plus complexes, comme celui de cette enquête policière, Lea permet aussi de manipuler les probabilités conditionnelles, et donc de définir des Booléens afin de pouvoir les mettre en place. Cela se fait en combinant les différents dés. 
+
+Plusieurs problèmes de probabilités classiques sont ainsi facilement traitées par Lea : un exemple issu de *The Doctrine of Chance* d'[Abraham de Moivre](https://fr.wikipedia.org/wiki/Abraham_de_Moivre) (calculer la probabilité de tomber sur l'as avec trois lancés) ; le célèbre [paradoxe des deux enfants](https://fr.wikipedia.org/wiki/Paradoxe_des_deux_enfants) ; le [problème de Monty Hall](https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall).
+
+Lea sera également utile aux joueurs de RPG, s'il faut calculer ses chances de gagner un combat contre un ennemi. Associée à une liste de mots et de règles de grammaire, Lea est aussi un très bon générateur de phrases aléatoires. 
+
+#### Probabilités et affaires judiciaires
+Le traitement du scénario présenté ci-dessus se fait donc grâce à la combinaison des informations fournies. On construit un [réseau bayésien](https://fr.wikipedia.org/wiki/R%C3%A9seau_bay%C3%A9sien) pour déterminer les probabilité général puis, à partir d'une liste de preuves, on pose les conditions qui mènent au résultat final (par exemple : *Mrs White n'est pas venue à l'interrogatoire*, *Mrs Peacock est ivre*, *Le tueur est une femme*, ...)
+
+Si la présentation s'appuie sur un scénario ludique, une *murder party*, Pierre Denis rappelle le rôle que peut avoir le calcul de probabilités dans les affaires judiciaires réelles. En particulier, il rappelle le cas du bordereau de l'Affaire Dreyfus, qui s'est fondé sur un mauvais calcul de probabilités. 
