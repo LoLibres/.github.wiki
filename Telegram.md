@@ -6,3 +6,4 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 
 - [fgallaire](fgallaire#telegram)
 - [jonker1](jonker1#telegram)
+- [JeanneSom](JeanneSom#telegram)
