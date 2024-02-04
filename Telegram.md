@@ -2,6 +2,10 @@
 
 Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisateur, en structurant le contenu dans une troisième partie.
 
+# Telegram 2024
+
+- [ReinedeCarreau](ReinedeCarreau#telegram)
+
 # Telegram 2023
 
 - [fgallaire](fgallaire#telegram)
