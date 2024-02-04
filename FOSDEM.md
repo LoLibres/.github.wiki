@@ -8,7 +8,7 @@ Dans un Wiki, il n'y a pas de fine gestion des droits, ainsi tout le monde peut 
 
 - [fgallaire](fgallaire#fosdem-2024)
 - [4R3MY](4R3MY#4R3MY)
-- [ReinedeCarreau](ReinedeCarreau#ReinedeCarreau)
+- [ReinedeCarreau](ReinedeCarreau#fosdem-2024)
 - [JeanneSom](JeanneSom#fosdem-2024)
 
 # FOSDEM 2023
