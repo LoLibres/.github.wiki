@@ -18,7 +18,7 @@ Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à 
 - *Mrs White - 10%*
 - *Professeur Plum - 25%*
 
-*Nous possédons également des informations fournies par Sigmund, un *profiler* très intelligent :*
+*Nous possédons également des informations fournies par Sigmund, un* profiler *de génie :*
 - *Si Mrs White est l'assassin, alors il y a une probabilité de 95% qu'elle ne se présente pas à l'interrogatoire, contre 20% sinon.*
 - *Si Mrs Peacock est innocente, alors il y a une probabilité de 75% qu'elle sache qui est l'assassin.*
 - *Si Mrs Peacock est l'assassin ou si elle sait qui est l'assassin, alors il y a 50% de chance pour qu'elle soit ivre. Si elle est innocente, cette probabilité tombe à 10%.*
