@@ -10,7 +10,7 @@
 Projet présenté par *Pierre Denis*, qui travaille comme ingénieur logiciel à *Space*.
 
 #### Présentation générale
-Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à calculer des probabilités, intuitif et facile à utiliser. Ses capacités sont présentées sur la base d'un scénario de résolution d'enquête policière :
+Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à _calculer des probabilités_, intuitif et facile à utiliser. Ses capacités sont présentées sur la base d'un scénario de résolution d'enquête policière :
 
 *Le Dr Black a été trouvé mort. Quatre suspects potentiels devront être étudiés. Nous disposons, pour chacun, de la probabilité qu'il soit coupable :*
 - *Colonel Mustard - 40%*
@@ -24,7 +24,7 @@ Lea (qui se prononce "lia" - L'IA) est un programme Python créé pour aider à 
 - *Si Mrs Peacock est l'assassin ou si elle sait qui est l'assassin, alors il y a 50% de chance pour qu'elle soit ivre. Si elle est innocente, cette probabilité tombe à 10%.*
 - *Si le Colonel Mustard est l'assassin, alors il y a 75% de chance que le Professeur Plum l'accuse, et 5% sinon.*
 
-Ces informations peuvent ensuite être transcrites dans le langage Python pour être exploitées par Lea.
+Ces informations peuvent ensuite être transcrites dans le _langage Python_ pour être exploitées par Lea.
 
 #### Les fonctionnalités de Lea
 
@@ -45,4 +45,7 @@ Si la présentation s'appuie sur un scénario ludique, une *murder party*, Pierr
 Cette conférence, initialement proposée par Fred Dixon et Steven Muegge, n'a été présentée que par ce dernier, son collègue étant absent. Steve Muegge est le directeur exécutif de "BigBlueButton", la plateforme dont il est question ici.
 
 #### "BigBlueButton", une introduction
-*BigBlueButton* est une plateforme de visioconférences utilisées pour construire des classes virtuelles : son objectif est de développer l'éducation à distance. Les cours en ligne y sont proposés dans plus de 55 langues et l'organisation compte plus de 150 développeurs ayant participé au projet. 
+*BigBlueButton* est une plateforme de visioconférences créée en 2007 à l'Université de Carlton, utilisée pour construire des classes virtuelles, fondé sur un LMS ([learning management system](https://fr.wikipedia.org/wiki/Learning_management_system)) : son objectif est de développer l'éducation à distance. Les cours en ligne y sont proposés dans plus de 55 langues, l'organisation compte plus de 150 développeurs ayant participé au projet et se fait dans la protection des données personnelles.   
+
+#### Développement et réception
+Depuis sa création en 2007, BigBlueButton n'a cessé de se développé et a trouvé son apogée pendant la période la pandémie de Covid 19. Dans le Baden-Württemberg en Allemagne, un total de 185 000 utilisateurs pour 3000 écoles ont fait usage de la plateforme. En France, le Ministère de l'Education Nationale a mis la plateforme a disposition des enseignants et utilisée par 500 000 individus. 
