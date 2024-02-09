@@ -26,7 +26,7 @@ Notre aptitude et notre capacité à nous adapter, à communiquer et à travaill
 
 **Le concept de systèmes multi-équipes (MTS) est abordé**: plusieurs équipes travaillent vers un objectif commun, modèle que l'on retrouve dans diverses industries. _Trois éléments d'un MTS réussi_ : 
 1. une coordination avec une communication claire
-1> . Partage des connaissances, flexibilité/adaptabilité, intercommunication vs intracommunication
+- Partage des connaissances, flexibilité/adaptabilité, intercommunication vs intracommunication
 1. des équipes locales hautement performantes et résilientes
 1. des dirigeants autonomes prêts à donner la priorité à l'objectif global plutôt qu'aux objectifs locaux.
 
