@@ -6,7 +6,7 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 
 - [ReinedeCarreau](ReinedeCarreau#telegram)
 - [JeanneSom](JeanneSom#telegram)
-- [ASet]
+- [ASet](ASet#Telegram)
 
 
 # Telegram 2023
