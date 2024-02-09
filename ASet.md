@@ -16,6 +16,30 @@ Quelques points supplémentaires :
 
 On note la mention, à juste titre, des intentions de censure du gouvernement Russe. On y note également celles d'autres gouvernements régulièrement cités à ce titre. L'hypocrisie du discours est de ne pas citer les gouvernements qui imposent une censure féroce, tout en posant comme des défenseurs du droit et de la démocratie...Ils se reconnaîtront.
 
+
+
 # FOSDEM 2024
+## [Learning from disaster response teams to save the internet](https://fosdem.org/2024/schedule/event/fosdem-2024-3553-learning-from-disaster-response-teams-to-save-the-internet/)
+L'objectif de cette conférence est d'explorer ce que la communauté open source peut apprendre des équipes de premiers intervenants/secouristes et de la science des réseaux sociaux. L'intervenante, Hannah Aubry, est responsable de Fast Forward chez Fazli.
+
+Notre aptitude et notre capacité à nous adapter, à communiquer et à travailler ensemble a contribué à notre succès. Une des façons efficaces que nous avons développées est la formation d'équipes pour répondre aux catastrophes naturelles et causées par l'Homme.
+
+Les catastrophes étant devenues plus complexes avec les progrès sociétaux, des réponses réfléchies et multiformes impliquant divers groupes et organisations se coordonnant au-delà des disciplines et des frontières est devenu impératif.
+
+**Le concept de systèmes multi-équipes (MTS) est abordé**: plusieurs équipes travaillent vers un objectif commun, modèle que l'on retrouve dans diverses industries. _Trois modèles clés d'un MTS réussi_ : 
+1. une coordination avec une communication claire
+1. des équipes locales hautement performantes et résilientes
+1. des dirigeants autonomes prêts à donner la priorité à l'objectif global plutôt qu'aux objectifs locaux.
+
+**Importance de la planification, de la coordination et de la communication dans les interventions en cas de catastrophe**: 
+* Une intervention efficace commence bien avant ou juste après qu'une catastrophe se produise. 
+* Importance cruciale d’une communication efficace et du partage des connaissances entre les équipes en période de crise.
+
+**Viabilité des équipes en cas de catastrophe**: 
+* Importance du soutien
+* Gestion du changement
+* Équilibre entre performance et résilience. Ils soulignent la différence entre les équipes qui réussissent et les équipes dont les gens veulent faire partie à long terme.
+
+
 # Éthique
 # CopyLeft
