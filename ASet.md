@@ -24,10 +24,9 @@ L'objectif de cette conférence est d'explorer ce que la communauté open source
 
 Notre aptitude et notre capacité à nous adapter, à communiquer et à travailler ensemble a contribué à notre succès. Une des façons efficaces que nous avons développées est la formation d'équipes pour répondre aux catastrophes naturelles et causées par l'Homme.
 
-Les catastrophes étant devenues plus complexes avec les progrès sociétaux, des réponses réfléchies et multiformes impliquant divers groupes et organisations se coordonnant au-delà des disciplines et des frontières est devenu impératif.
-
-**Le concept de systèmes multi-équipes (MTS) est abordé**: plusieurs équipes travaillent vers un objectif commun, modèle que l'on retrouve dans diverses industries. _Trois modèles clés d'un MTS réussi_ : 
+**Le concept de systèmes multi-équipes (MTS) est abordé**: plusieurs équipes travaillent vers un objectif commun, modèle que l'on retrouve dans diverses industries. _Trois éléments d'un MTS réussi_ : 
 1. une coordination avec une communication claire
+1> . Partage des connaissances, flexibilité/adaptabilité, intercommunication vs intracommunication
 1. des équipes locales hautement performantes et résilientes
 1. des dirigeants autonomes prêts à donner la priorité à l'objectif global plutôt qu'aux objectifs locaux.
 
