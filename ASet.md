@@ -1,3 +1,7 @@
+TP groupe LoLibres 2024
+
+# Telegram
+## Sécurité Messagerie Telegram
 L'article "Idée recette : une messagerie cryptée aux morilles" explore le bras de fer juridique en cours entre Telegram, une application de messagerie instantanée, et le gouvernement russe. Ce dernier exige que Telegram fournisse les informations nécessaires pour déchiffrer les messages échangés sur sa plateforme, ce que l'entreprise refuse. Cette situation incertaine remet en question l'avenir de Telegram en Russie.
 
 L'article analyse ce conflit, soulignant la tension entre cryptographie, vie privée et politique. L'argument du gouvernement russe, affirmant que l'obtention des clés de déchiffrement ne viole pas la confidentialité des utilisateurs, est jugé fallacieux par l'auteur.
