@@ -39,6 +39,10 @@ Notre aptitude et notre capacité à nous adapter, à communiquer et à travaill
 * Gestion du changement
 * Équilibre entre performance et résilience. Ils soulignent la différence entre les équipes qui réussissent et les équipes dont les gens veulent faire partie à long terme.
 
+## Reinventing database exploration with Azimutt
+Loic Knuchel - Doctolib
+Difficulté à identifier les modèles et relations au sein de la base de donnée. Ruby ne défini pas les propriétés dans le modèle mais juste leur relations. Recherche d'un outil pour explorer la base de données de Doctolib. Des outils existent: ERD, etc... mais ne répondent pas au besoin.
+Loic Knuchel montre ensuite Azimutt un projet open source sur lequel il travail depuis 3 ans pour permettre l'exploration de larges bases de données, localement, etc...
 
 # Éthique
 # CopyLeft
