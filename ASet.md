@@ -15,3 +15,7 @@ Quelques points supplémentaires :
 * Le texte rappelle le contexte plus large de "domestication" d'internet par le gouvernement russe, visant à contrôler tous les acteurs, y compris les applications de messagerie.
 
 On note la mention, à juste titre, des intentions de censure du gouvernement Russe. On y note également celles d'autres gouvernements régulièrement cités à ce titre. L'hypocrisie du discours est de ne pas citer les gouvernements qui imposent une censure féroce, tout en posant comme des défenseurs du droit et de la démocratie...Ils se reconnaîtront.
+
+# FOSDEM 2024
+# Éthique
+# CopyLeft
