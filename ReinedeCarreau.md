@@ -70,10 +70,31 @@ A quelle étape du processus de création les _copyright_ peuvent-ils être enfr
 
 #### La question des oeuvres dérivées 
 Imaginons un opéra inspiré du _Seigneur des anneaux_ de Tolkien. Alors, plusieurs _copyright_ existent simultanément. Une compagnie qui voudrait jouer cet opéra devrait obtenir l'autorisation à la fois de la part du créateur de l'opéra et de _Middle Earth Enterprise_. Certains groupes, comme Linux Kernel, ont plusieurs milliers de _copyright_ et pour l'utiliser, il faut réunir les licences pour chacun d'entre eux. Les logiciels sont couverts au même titre que les oeuvres de littérature.
-Concernant les productions des modèles de langage, si nous sommes propriétaires du texte ou de l'image issus de notre prompt, il reste cependant possible d'enfreindre le droit d'auteur avec leur utilisation. Pour illustrer ce problème, Andrew Katz fait une expérience sur ChatGPT à partir d'un poème de Lewis Carroll : il lui demande d'écrire un poème intitulé _"Jabberwocky"_ : Carroll a en effet inventé des mots spécifiquement pour ce poème, qui sont réutilisés dans la production de ChatGPT. Il se trouve que les oeuvres de Carroll ne sont plus sous _copyright_ : mais le savait-il ? Ou bien OpenAI a les licences nécessaires pour reproduire également des oeuvres qui sont sous _copyright_ ? Dans ce cas, la faute reviendrait à l'utilisateur. 
+Concernant les productions des modèles de langage, si nous sommes propriétaires du texte ou de l'image issus de notre prompt, il reste cependant possible d'enfreindre le droit d'auteur avec leur utilisation. Pour illustrer ce problème, Andrew Katz fait une expérience sur ChatGPT à partir d'un **poème de Lewis Carroll** : il lui demande d'écrire un poème intitulé _"Jabberwocky"_ : Carroll a en effet inventé des mots spécifiquement pour ce poème, qui sont réutilisés dans la production de ChatGPT. Il se trouve que les oeuvres de Carroll ne sont plus sous _copyright_ : mais le savait-il ? Ou bien OpenAI a les licences nécessaires pour reproduire également des oeuvres qui sont sous _copyright_ ? Dans ce cas, la faute reviendrait à l'utilisateur. 
 D'autres exemples célèbres d'oeuvres dérivées sont analysés : 
 - La chanson _My sweet Lord_ de George Harrison, dont la mélodie est très proche que celle de _He's so fine_ des Chiffons, mais le chanteur a assuré n'avoir jamais entendu cette chanson. Mais comment le prouver ? Et si cette inspiration avait été faite inconsciemment, quelle responsabilité lui donner ? 
 - La société "New English Teas" ne voulant pas payer de licence pour utiliser la célèbre photographie _The Red bus_, d'un bus anglais rouge sur un décor en noir et blanc, et ont pris une nouvelle photo retouchée avec le même effet. Nous avons ici un bon exemple de distinction entre _idée_ (celle du bus rouge sur fond monochrome) et _expression_ (la photo elle-même). L'infraction devrait ne porter que sur l'expression, mais la question se pose ici. 
 
 #### Conclusion
 Evidemment, différentes interprétations et règles existent selon les juridictions. Pour l'utilisation d'un prompt, des coïncidences peuvent exister : plusieurs individus pourraient produire le même texte ou la même image, ou du moins des oeuvres très semblables. 
+
+## Conférence 4 : "Practical introduction to safe reinforcement learning"
+Cette petite conférence de 15 minutes est présentée par Kryspin Varys, un développeur d'applications pour Android et chercheur à l'université de Southampton autour de l'[apprentissage par renforcement](https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement).
+
+#### Origine de la réflexion
+Du fait de ses recherches sur l'apprentissage par renforcement, Kryspin Varys s'est posé la question de la sécurité : comment l'introduire dans les algorithmes d'apprentissage ? Cette idée lui vient suite à la lecture d'un article : [Simulation of AI drone killing its human operator was hypothetical, Air Force says](https://www.reuters.com/article/idUSL1N38023R/) Cette anecdote conduit à s'interroger sur ce genre de risque : comment s'assurer que les IA suivront bien les objectifs que nous nous fixons, tout en respectant nos préférences ? Même s'il s'agit d'une hypothèse, cela reste un exemple de la raison pour laquelle nous devons travailler sur la question de la sécurité dans l'apprentissage.
+
+#### Fonctionnement et objectifs
+Ce type de _machine learning_ fonctionne par un système de **pénalités** et de **récompenses**. Un petit jeu est présenté pour permettre de mieux saisir le principe. Deux variantes sont proposées. dans les deux cas, la machine doit déplacer un personnage sur une carte et remplir ces objectifs.
+
+**Première hypothèse pour intégrer la sécurité : modifier les critères d'optimisation** 
+Comme l'apprentissage par renforcement fonctionne par un système de pénalités et de récompenses, on introduit une pénalité pour les actions non sécurisées. Dans ce scénario, le personnage se déplace sur la glace et certaines cases sont de l'eau, où il ne doit pas tomber.
+- Atteindre le point d'arrivée (100 points)
+- Le faire en minimisant le nombre de déplacement (un déplacement = -1 point)
+- Le faire sans que le personnage ne passe sur certaines cases (S'il le fait, le score tombe à 0)
+La machine apprend donc à maximiser son score, à partir de ces trois règles. 
+
+**Deuxième hypothèse pour intégrer la sécurité : modifier les actions de l'agent**
+Ce deuxième scénario consiste à empêcher directement certaines actions depuis la programmation. Plutôt que de lui apprendre à ne pas _vouloir_  aller sur les mauvaises cases, on cherche ici tout simplement à l'en empêcher avec l'utilisation d'un bouclier.
+
+#### Commentaires
