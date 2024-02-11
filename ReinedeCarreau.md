@@ -3,7 +3,11 @@
 ## Terrorisme : am, stram, gram, pic et pic et Telegram
 Lien de l'article : [Terrorisme : am, stram, gram, pic et pic et Telegram](https://reflets.info/articles/terrorisme-am-stram-gram-pic-et-pic-et-telegram)
 
+Sur la papier, l'application Telegram semble être, à l'heure des inquiétudes sur la surveillance généralisée, une opportunité pour tous ceux qui souhaitent pouvoir communiquer sans craindre _Big Brother_. Pourtant, cette même application, utilisée en politique comme en famille, a été accusée d'être "taillée pour les terroristes." Une accusation forte mais qui met en lumière la duplicité de toute invention technique. Mais pour quelles raisons de telles accusations ont-elles été lancées ?
 
+#### Attentats et services de renseignement
+
+Le ministre de l'intérieur Bernard Cazeneuve s'était exprimé sur le problème des messageries cryptées, déclarant que cela rendait difficile le travail des services de renseignement. Il ira même jusqu'à proposer une "initiative internationale contre le chiffrement". 
 
 
 # **FOSDEM 2024**
