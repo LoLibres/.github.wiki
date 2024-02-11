@@ -7,8 +7,15 @@ Sur la papier, l'application Telegram semble être, à l'heure des inquiétudes 
 
 #### Attentats et services de renseignement
 
-Le ministre de l'intérieur Bernard Cazeneuve s'était exprimé sur le problème des messageries cryptées, déclarant que cela rendait difficile le travail des services de renseignement. Il ira même jusqu'à proposer une "initiative internationale contre le chiffrement". 
+Le ministre de l'intérieur Bernard Cazeneuve s'était exprimé sur le problème des messageries cryptées, déclarant que cela rendait difficile le travail des services de renseignement. Il ira même jusqu'à proposer une "initiative internationale contre le chiffrement" : autrement dit, s'accorder avec d'autres pays pour forcer les sociétés gérant ces messageries à fournir des informations dans le cas d'enquêtes. Cela suit l'assassinat d'un prêtre à St-Étienne-du-Rouvray par deux djihadistes, dont l'un était utilisateur de Telegram. Il fréquentait apparemment une chaîne "privée", populaire auprès des djihadistes français, sur laquelle il aurait annoncé son projet d'attentat une semaine avant de passer à l'acte.
 
+#### Telegram : chaînes privées et chiffrement
+
+Le fonctionnement de Telegram est le suivant : il est possible que certaines chaînes de conversation soient "privées", c'est-à-dire qu'elles nécessitent une invitation pour être rejointe. S'ils le souhaitent, ils peuvent activer une option afin que la conversation soit chiffrée de bout en bout. Cela signifie que la société Telegram elle-même n'aura pas accès à la conversation : le seul moyen de la lire sera à partir du téléphone de l'un des interlocuteurs. Hors de ces chaînes privées, Telegram peut en effet avoir accès à tout ce qui passe sur la messagerie. 
+
+#### Telegram : la cause d'un attentat ?
+
+Cependant, Telegram n'a rien d'exceptionnel pour les utilisateurs lambdas : l'utilisation de cette application plutôt qu'une autre lors de l'attentat n'était peut-être qu'anecdotique, un hasard. En effet, Telegram n'est pas la seule application ayant été utilisée par des terroristes au cours des dernières années, pas même le seul moyen de communication. Le fait que cet individu ait échappé à la vigilance policière peut s'expliquer par de nombreux autres facteurs : le danger a peut-être été minimisé, ses paroles peu prises au sérieux, ou le passage à l'acte plus rapide que prévu. Les services de renseignement sont faillibles : ceci est peut-être la seule conclusion que nous puissions tirer de façon certaine. 
 
 # **FOSDEM 2024**
 
