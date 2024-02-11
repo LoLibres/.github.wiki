@@ -62,11 +62,18 @@ Dans l'avenir, BigBlueButton veut mettre l'accent sur cette collaboration, pour 
 Conférence présentée par Andrew Katz, avocat anglais. Depuis peu, il conseille des clients sur l'utilisation et les droits autour des modèles de langage. Sa conférence est sous-titrée _"Mome raths and slithy toves"_, en référence à Lewis Carroll.
 
 #### Quelques généralités
-En droit, les modèles de langage sont considéré comme des _données_, c'est-à-dire des faits. Or, les faits ne peuvent être mis sous _copyright_. Les productions générées par les modèles de langage appartiennent alors à la personne (ou l'entreprise) qui a écrit le prompt entré dans le générateur. 
+En droit, les modèles de langage sont considéré comme des _données_, c'est-à-dire des faits. Or, les faits ne peuvent être mis sous _copyright_. On distingue aussi les _idées_ et les _expressions_. Les productions générées par les modèles de langage appartiennent alors à la personne (ou l'entreprise) qui a écrit le prompt entré dans le générateur. 
 Cependant, ces productions peuvent contenir des _copyright_ ou servir à construire une **oeuvre dérivée** (cf. section suivante)
 A quelle étape du processus de création les _copyright_ peuvent-ils être enfreints ? 
 - Au moment où nous donnons les informations au modèle
 - Au moment où les résultats sont générés
 
 #### La question des oeuvres dérivées 
-Imaginons un opéra inspiré du _Seigneur des anneaux_ de Tolkien. Alors, plusieurs _copyright_ existent simultanément. Une compagnie qui voudrait jouer cet opéra devrait obtenir l'autorisation à la fois de la part du créateur de l'opéra et de _Middle Earth Enterprise_.
+Imaginons un opéra inspiré du _Seigneur des anneaux_ de Tolkien. Alors, plusieurs _copyright_ existent simultanément. Une compagnie qui voudrait jouer cet opéra devrait obtenir l'autorisation à la fois de la part du créateur de l'opéra et de _Middle Earth Enterprise_. Certains groupes, comme Linux Kernel, ont plusieurs milliers de _copyright_ et pour l'utiliser, il faut réunir les licences pour chacun d'entre eux. Les logiciels sont couverts au même titre que les oeuvres de littérature.
+Concernant les productions des modèles de langage, si nous sommes propriétaires du texte ou de l'image issus de notre prompt, il reste cependant possible d'enfreindre le droit d'auteur avec leur utilisation. Pour illustrer ce problème, Andrew Katz fait une expérience sur ChatGPT à partir d'un poème de Lewis Carroll : il lui demande d'écrire un poème intitulé _"Jabberwocky"_ : Carroll a en effet inventé des mots spécifiquement pour ce poème, qui sont réutilisés dans la production de ChatGPT. Il se trouve que les oeuvres de Carroll ne sont plus sous _copyright_ : mais le savait-il ? Ou bien OpenAI a les licences nécessaires pour reproduire également des oeuvres qui sont sous _copyright_ ? Dans ce cas, la faute reviendrait à l'utilisateur. 
+D'autres exemples célèbres d'oeuvres dérivées sont analysés : 
+- La chanson _My sweet Lord_ de George Harrison, dont la mélodie est très proche que celle de _He's so fine_ des Chiffons, mais le chanteur a assuré n'avoir jamais entendu cette chanson. Mais comment le prouver ? Et si cette inspiration avait été faite inconsciemment, quelle responsabilité lui donner ? 
+- La société "New English Teas" ne voulant pas payer de licence pour utiliser la célèbre photographie _The Red bus_, d'un bus anglais rouge sur un décor en noir et blanc, et ont pris une nouvelle photo retouchée avec le même effet. Nous avons ici un bon exemple de distinction entre _idée_ (celle du bus rouge sur fond monochrome) et _expression_ (la photo elle-même). L'infraction devrait ne porter que sur l'expression, mais la question se pose ici. 
+
+#### Conclusion
+Evidemment, différentes interprétations et règles existent selon les juridictions. Pour l'utilisation d'un prompt, des coïncidences peuvent exister : plusieurs individus pourraient produire le même texte ou la même image, ou du moins des oeuvres très semblables. 
