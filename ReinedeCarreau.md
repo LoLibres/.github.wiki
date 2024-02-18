@@ -119,4 +119,14 @@ J'ajoute quelques commentaires personnels suite à l'écoute de cette conférenc
 
 # **Ethique**
 
-[Coming soon]
+## Qu'est-ce qu'un Copyleft ?
+Par Richard Stallman
+
+#### Problème traité
+Cet article interroge la possibilité de rendre une oeuvre libre, au sens où n'importe qui pourrait l'utiliser, le modifier et le redistribuer. On pourrait penser qu'une façon simple de le faire serait tout simplement de *ne pas mettre* de *copyright*. Le problème que cela pose, c'est que l'absence de *copyright* permet certes de distribuer librement le modèle, il suppose aussi que n'importe qui pourra, après modification, poser un *copyright* à son propre nom sur cette oeuvre. Or, l'objectif est aussi que le modèle reste libre quoi qu'il arrive. C'est à cela que va servir la mise sous *copyleft*.
+
+#### Définition
+Un *copyleft* est un terme créé par imitation du mot *copyright* et doit être traduit par "gauche d'auteur". Mettre un modèle sous *copyleft* signifie non pas qu'il tombe dans le domaine public, mais qu'il est interdit d'en faire une propriété privée. Paradoxalement, cette unique interdiction, restriction d'une liberté - nous n'avons *plus le droit* de le mettre sous *copyright* -, est ce qui va permettre une liberté positive maximale. 
+
+#### Première occurrence
+C'est en 1983 que Richard Stallman lance le projet [GNU](https://fr.wikipedia.org/wiki/GNU), première utilisation du *copyleft*.
