@@ -2,7 +2,7 @@
 
 # TP 3 : FOSDEM 2024 
 
-**Conférence : Artificial intelligence and Copyright (Intelligence artificielle et Copyright), Andrew Katz **
+## **Conférence : Artificial intelligence and Copyright (Intelligence artificielle et Copyright), Andrew Katz **
 
 
 Il y a plusieurs mythes relatifs à la relation à l’application des copyright à l’intelligence artificielle, dont : 
@@ -49,7 +49,7 @@ Des questions juridiques restent en suspens. Par exemple, il existe une clause s
 
 
 
-TP 6 : Copyleft 
+# TP 6 : Copyleft 
 
 ![HS](https://github.com/LoLibres/.github/assets/158500472/097c2dd7-9259-4f2d-8bae-4ca9f20fe29e)
 
