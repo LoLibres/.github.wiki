@@ -4,7 +4,7 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 
 # Copyleft 2024
 
--[ReinedeCarreau](ReinedeCarreau#copyleft)
+- [ReinedeCarreau](ReinedeCarreau#copyleft)
 
 # Copyleft 2023
 
