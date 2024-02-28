@@ -133,3 +133,7 @@ C'est en 1983 que Richard Stallman lance le projet [GNU](https://fr.wikipedia.or
 
 
 Version PDF : [FOSDEM & ETHIQUE - PDF](https://github.com/LoLibres/.github/blob/main/FOSDEM.pdf)
+
+# **Copyleft**
+
+![Copyleft score](https://github.com/ReinedeCarreau/Documents/blob/main/Copyleft.jpg?raw=true)
