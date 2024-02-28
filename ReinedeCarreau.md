@@ -132,7 +132,7 @@ Un *copyleft* est un terme créé par imitation du mot *copyright* et doit être
 C'est en 1983 que Richard Stallman lance le projet [GNU](https://fr.wikipedia.org/wiki/GNU), premier système d'exploitation permettant de mettre un produit sous *copyleft*. Il existe aujourd'hui plusieurs licences permettant plusieurs utilisations spécifiques en fonction de ce que nous voulons permettre avec notre logiciel. Les clauses seront donc différentes selon la licence choisie. 
 
 
-Version PDF : [FOSDEM & ETHIQUE - PDF](https://github.com/ReinedeCarreau/Documents/blob/main/FOSDEM.pdf)
+Version PDF : [FOSDEM & ETHIQUE - PDF](blob:https://github.com/15885573-7020-4429-a551-2ef7f1a4463c)
 
 # **Copyleft**
 
