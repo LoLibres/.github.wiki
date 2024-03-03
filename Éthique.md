@@ -5,7 +5,7 @@ Chaque étudiant doit réutiliser sa propre page du wiki avec son nom d'utilisat
 # Éthique 2024
 
 - [Reinedecarreau](ReinedeCarreau#ethique)
-
+- [JeanneSom](JeanneSom#éthique)
 
 # Éthique 2023
 
