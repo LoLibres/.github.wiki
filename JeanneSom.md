@@ -1,3 +1,18 @@
+# FOSDEM 2024
+**/!\ En cours de rédaction**
+
+## Construire une communauté Open Source, un ami à la fois
+[Building an Open Source Community One Friend at a Time](https://fosdem.org/2024/schedule/event/fosdem-2024-2776-building-an-open-source-community-one-friend-at-a-time/)
+
+### Qu'est-ce qu'une communauté ?
+
+### Une communauté dans la vraie vie
+
+### Une communauté dans le monde de l'Open Source
+
+# Éthique
+**à venir**
+
 # Telegram
 
 ## Censure : 2018, une année noire pour les libertés
@@ -22,15 +37,6 @@ Dans la deuxième partie de l'article, l'auteur déplore les décisions de Googl
 
 Il cite ensuite deux autres solutions : renouveler régulièrement l'adresse IP de ses serveurs et passer par une anonymisation via le réseau Tor mais explique que ces deux solutions sont beaucoup plus risquées.
 
+# Copyleft
 
-# FOSDEM 2024
-**/!\ En cours de rédaction**
-
-## Construire une communauté Open Source, un ami à la fois
-[Building an Open Source Community One Friend at a Time](https://fosdem.org/2024/schedule/event/fosdem-2024-2776-building-an-open-source-community-one-friend-at-a-time/)
-
-### Qu'est-ce qu'une communauté ?
-
-### Une communauté dans la vraie vie
-
-### Une communauté dans le monde de l'Open Source
+![best](https://github.com/LoLibres/.github/assets/157734478/6e13ae2e-d440-4c6b-a4e6-e9265d4e0e7d)
