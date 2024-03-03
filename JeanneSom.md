@@ -39,4 +39,5 @@ Il cite ensuite deux autres solutions : renouveler régulièrement l'adresse IP 
 
 # Copyleft
 
-![best](https://github.com/LoLibres/.github/assets/157734478/6e13ae2e-d440-4c6b-a4e6-e9265d4e0e7d)
+![best](https://github.com/LoLibres/.github/assets/157734478/269fa62e-ee8d-4ddd-8cf4-9742aaf5f250)
+
