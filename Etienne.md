@@ -1,21 +1,21 @@
 <div align = "justify">  
-<u>Telegram</u>
+# <u>Telegram</u>
  
-Terrorisme : am, stram, gram, pic et pic et Telegram
+## Terrorisme : am, stram, gram, pic et pic et Telegram
 
-<u>Terrorisme sur messagerie</u> 
+### <u>Terrorisme sur messagerie</u> 
 
 L'assassinat d'un prêtre par deux djihadistes se revendiquant de l'état islamique a déclenché des réflexions sur l'utilisation des outils de messageries, notamment Telegram.
 Cette application a été mis sur le devant de la scène par la presse, via des articles présentant l'application comme impénétrables et donc idéale pour passer des messages discrètement.
 Les politiques soulèvent alors la question de l'accès aux conversations par la mise à disposition des outils de déchiffrage particulièrement lors des enquêtes. L'article questionne la véracité de ces déclarations et suggère un motif caché qui reste à prouver.
 
-<u>Les fonctionnements de Telegram</u> 
+### <u>Les fonctionnements de Telegram</u> 
 Il existe deux modes de fonctionnement.
 Le premier est le fonctionnement entre deux interlocuteurs, les conversations sont alors chiffrées de bout en bout (si activé car ce n'est pas le fonctionnement par défaut). Ce chiffrage dépend alors seulement des appareils et Telegram ne peut pas avoir accès à ces messages. Sauf faille de sécurité.
 
 Dans le cas de conversations groupées, le chiffrement se fait par les serveurs Telegram, ce  qui signifie qu'ils ont accès aux contenus des conversations. Bien que réticent à fournir les contenus, Telegram pourrait changer d'avis en tenant compte du terrorisme.
 
-<u>Utilisation par les terroristes</u> 
+### <u>Utilisation par les terroristes</u> 
 
 L'utilisation faite par les terroristes est simple, créer une conversation de groupe dans laquelle on ne peut rentrer que par invitation, à l'aide d'un lien. La difficulté réside dans le contrôle, pour rester discret il faut être peu nombreux, mais le but étant de recruter, le nombre de participants augmente forcément. Ce qui crée des failles et rend possible l'infiltration par les services de défense du territoire. 
 Pourquoi utiliser Telegram ? D'après l'article, Telegram est "mainstream", et que l'applications a été utilisée en masse suite à la mise en place de suspensions de compte massives sur twitter. Une application victime de son succès utilisée par des internautes comme les autres (avec toutefois des intentions pas comme les autres).
