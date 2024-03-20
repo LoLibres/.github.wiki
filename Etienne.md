@@ -67,6 +67,9 @@ Pour finir avec humour, M.Denis nous propose un léger bug dû à un oubli d'imp
 Les utilisations sont impressionnantes et semblent avoir un champ d'application très large et particulièrement lors de vraies affaires judiciaires, même si le cas présenté ici est ludique.
 
 
+# COPYLEFT
+
+![image](https://github.com/LoLibres/.github/assets/157988996/9b57afe4-e236-43dd-9d4a-666bef73390b "Score copyleft")
 
 
 
