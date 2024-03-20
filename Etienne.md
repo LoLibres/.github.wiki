@@ -69,7 +69,7 @@ Les utilisations sont impressionnantes et semblent avoir un champ d'application 
 
 # COPYLEFT
 
-![image](https://github.com/LoLibres/.github/assets/157988996/9b57afe4-e236-43dd-9d4a-666bef73390b "Score copyleft")
+![image](https://github.com/LoLibres/.github/assets/157988996/1f1950ea-f2ac-4fba-bac1-54af6471ad06)
 
 
 
