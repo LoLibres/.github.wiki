@@ -46,6 +46,31 @@ Il est possible de filtrer ce qui est généré par l'intelligence artificielle 
 
 Des questions juridiques restent en suspens. Par exemple, il existe une clause spécifique au Royaume-Uni selon laquelle les contenus générés par des intelligences artificielles appartiennent aux personnes qui ont "fait l'arrangement", mais cette notion n'est pas claire : est-ce le concepteur du modèle, ou la personne qui inscrit une commande ? Il s'agirait plutôt de la personne qui inscrit la commande, mais les décisions de justice à venir préciseront tout cela. 
 
+# TP 4 : Ethique des logiciels libres
+
+Richard M. Stallman : qu'est-ce qu'un "logiciel libre" ? 
+
+Définition du logiciel libre : la liberté pour les utilisateurs d'exécuter, de copier, de distribuer, de modifier et d'améliorer le logiciel. Cette liberté n'implique pas que le logiciel soit gratuit : il est possible de payer pour obtenir un logiciel libre. Des logiciels commerciaux existent, et sont même importants. 
+
+Être un logiciel libre suppose une condition : l'accessibilité du corde source. 
+
+Le copyleft est une règle qui signifie, pour simplifier, que lorsque vous que des programmes sont redistribués, des restrictions ne doivent pas être ajoutes pour retirer les libertés fondamentales au public.  Le projet GNU fait usage d'un copyleft, mais ce n'est pas le cas de tous les logiciels libres. 
+
+Développer un logiciel libre ne signifie pas non plus être au-delà du contrôle gouvernemental et des sanctions économiques. Un Etat peut tout à fait imposer des restrictions à la distribution des logiciels. Toutefois, le développeur du logiciel ne doit jamais placer ces restrictions de sa propre initiative, de sorte à ce qu'elles n'affectent pas les personnes qui se trouvent hors des juridictions concernées. 
+
+Les manuels font partie des logiciels libres, et donc ils doivent être également libres. 
+
+Le terme "d'open source" est proche de celui de logiciel libre, mais les deux ne sont pas parfaitement identiques. La notion de "logiciel libre" a des exigences plus importantes en termes de liberté que celle d'open source, ce qui explique pourquoi il vaut mieux la privilégier. 
+
+
+Richard M. Stallman : pourquoi le Copyleft ? 
+
+Toute personne qui utilise un code "libre" dans un logiciel non-libre essaie d'interdire cette possibilité aux autres. On pourrait croire, par conséquent, que ce n'est pas le problème de la personne qui a rédigé initialement ce code. 
+
+Or, au contraire, cette personne aurait pu utiliser un "copyleft", et donc empêcher la réutilisation de son code à des fins contraires à celle du logiciel libre. Richard M. Stallman en parle en termes éthiques : si on laisse faire, on manque à son devoir de défendre cette liberté pour les autres. 
+
+Il ne s'agit pas d'accuser toute personne qui diffuse un code sous une des licences BSD ou "non-copyleft", mais d'insister sur l'importance d'utiliser le copyleft. 
+
 
 
 
