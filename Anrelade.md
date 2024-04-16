@@ -71,10 +71,17 @@ Or, au contraire, cette personne aurait pu utiliser un "copyleft", et donc empê
 
 Il ne s'agit pas d'accuser toute personne qui diffuse un code sous une des licences BSD ou "non-copyleft", mais d'insister sur l'importance d'utiliser le copyleft. 
 
+#TP 5 : Pandoc 
+
+Les articles précédents ont été convertis en format DocBook grâce à Pandoc. 
+
+[TP5.txt](https://github.com/LoLibres/.github/files/15001776/TP5.txt)
 
 
 
 # TP 6 : Copyleft 
 
 ![HS](https://github.com/LoLibres/.github/assets/158500472/097c2dd7-9259-4f2d-8bae-4ca9f20fe29e)
+
+
 
