@@ -71,7 +71,7 @@ Or, au contraire, cette personne aurait pu utiliser un "copyleft", et donc empê
 
 Il ne s'agit pas d'accuser toute personne qui diffuse un code sous une des licences BSD ou "non-copyleft", mais d'insister sur l'importance d'utiliser le copyleft. 
 
-#TP 5 : Pandoc 
+# TP 5 : Pandoc 
 
 Les articles précédents ont été convertis en format DocBook grâce à Pandoc. 
 
