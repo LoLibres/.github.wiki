@@ -1,13 +1,13 @@
-#TP1 : Telegram
-##Le monde selon Telegram 
+# TP1 : Telegram
+## Le monde selon Telegram 
 Telegram, par ses qualités cryptographiques et ses infrastructures juridiques et techniques complexes, est souvent présenté comme la plateforme de messagerie qu’utilisent les djihadistes. Ses infrastructures techniques seraient réparties sur plusieurs points de la planète pour des raisons de vitesse et de sécurité, et ceci lui permettra, juridiquement, d’être hors de portée des Etats.
 
-###Coding Dojo
+### Coding Dojo
 Le code source de Telegram contient les adresses IP sur lesquelles les applications trouvent un serveur MTProto auquel se connecter (MTProto est le nom du protocole de communication). Chaque IP désigne le point d’entrée d’un Data Center, qui héberge en fait un groupe de serveurs.
 
 Pour pouvoir ajouter des data centers en cas de besoin, sans que l’utilisateur ait besoin d’effectuer une mise à jour à chaque fois, les développeurs de Telegram ont mis en place un mécanisme qui permet de récupérer une liste à jour des adresses à partir de l’adresse de départ.
 
-###Internet vu du ciel
+### Internet vu du ciel
 En général, on se représente Internet comme un réseau en étoile avec un centre où ils résident les informations. En fait, Internet est décentralisé, comme un maillage de réseaux qui sont interconnectés. 
 
 Par exemple, le cheminement des informations pour une recherche Google est comme ceci : il passe d’abord par le réseau de fournisseur d’accès, puis par les réseaux des points d’échange, jusqu’à arriver au réseau interne de l’un des centres de données de Google qui permettra au paquet d’arriver à destination.
@@ -16,18 +16,18 @@ Chacun de ces réseaux, gérés par des hébergeurs (universités, fournisseurs�
 
 Deux des AS de Telegram sont appairés à d’autres entreprises (Hurricane Electric et Vodafone Group), et possèdent des outils qui permette de trouver des routes BGP plus facilement depuis différentes implantations. Certaines de ces routes permettent de déduire approximativement l’emplacement des data centers de Telegram (deux DC aux Etats-Unis, deux autres aux Pays-Bas et le dernier à Singapour). 
 
-###Atlas to the rescue
+### Atlas to the rescue
 Pour vérifier l’emplacement des data centers, on peut utiliser RIPE Atlas, un réseau de mesure composé de milliers de sondes installées dans la plupart des pays qui permettent de faires des mesures basiques comme l’accessibilité, latence, routes et résolution de noms de domaine. On peut aussi vérifier si un pays ou un opérateur censure un site Web.
 
 Ce qui nous intéresse, pour vérifier l’emplacement des DC, est la mesure du ping c’est-à-dire mesurer le temps nécessaire pour obtenir une réponse à une requête envoyée à machine donnée, plus ce temps est court, plus l’endroit où on sonde est proche des DC de Telegram. Par exemple en effectuant la mesure depuis une sonde située à Singapour, on obtient un temps inférieur à 3 ms, ce qui est bien en dessous de ce qu’on obtient depuis la Malaisie, la Thaïlande, l’Australie et le Japon. Selon cette mesure, il est très probable qu’un des DC se trouve bien à Singapour. 
 
-###Eparpillé façon puzzle
+### Eparpillé façon puzzle
 
 Lorsqu’un utilisateur essais de connecter son appareil à son compte Telegram, l’application transmet son numéro de mobile à une serveur Telegram. Au départ de cette séquence, l’application se connecte à un DC au hasard, le serveur possède alors des codes d’erreur pour demander à l’app de migrer vers un autre DC. Par exemple, lorsque l’utilisateur n’a pas de compte Telegram, le code ‘NETWORK_MIGRATE’ est renvoyé. Dans ce cas, le server essaie alors de déterminer l’emplacement de l’utilisateur à partir de l’adresse IP de son terminal et lui propose le DC le plus proche. En revanche si le numéro de téléphone est connu, le serveur renvoie le code d’erreur ‘PHONE_MIGRATE’ et migre vers le DC auquel l’utilisateur est associé. Ensuite, toutes les données de l’utilisateur seront stockées dans le DC choisi. 
 
 L’infrastructure de Telegram est donc distribuée sur trois parties du monde qui opèrent relativement indépendamment les unes des autres. 
 
-###Pataphysique des câbles
+### Pataphysique des câbles
 Singapour, les Pays-Bas et la Floride ne sont pas sélectionnés par hasard, ils sont choisis en raison de leur emplacement stratégique, leur connectivité et leur densité en centres de données. Ils sont donc choisis pour des raisons techniques. Cependant ces choix n’offrent aucune garantie en termes de sécurité, car les législations de ces régions permettent des saisies de données et des interceptions par les agences gouvernementales. 
 
 En revanche, le développement du chiffrement en transit rend les interceptions de données sur les réseaux de plus en plus inefficace, poussant les autorités à se concentrer sur les fournisseurs de services et les hébergeurs. Des pratiques telles que le scan d’emails, comme celui de Yahoo ! pour le compte d’une agence gouvernementale américaine pourraient devenir plus courantes à l’avenir. 
