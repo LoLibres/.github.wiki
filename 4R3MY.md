@@ -81,6 +81,9 @@ Développez votre communauté tout en atteignant les objectifs : trouvez des con
 
 Construire une communauté durable est en effet difficile, mais en réfléchissant aux objectifs visés et en utilisant des mesures et indicateurs, cela permettra de trouver des nouvelles façons d’améliorer une communauté open source.  
 
+#TP4 : Ethique
+
+
 
 
 
