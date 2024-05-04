@@ -103,6 +103,10 @@ Par exemple, un logiciel qualifié non-libre est un programme dans lequel le dé
 
 Dire qu’une licence de logiciel est libre ou non fait l’objet d’une réflexion intense au niveau de l’acceptable et du non acceptable sur les restrictions de la licence. Si celles-ci portent atteinte à la liberté d’utilisation/modification/distribution et qu’elles ne sont pas légitimes, la licence sera qualifiée de non-libre. 
 
+# TP5 : Pandoc
+
+FOSDEM : 
+Ethique : 
 
 
 
