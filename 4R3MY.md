@@ -83,6 +83,27 @@ Construire une communauté durable est en effet difficile, mais en réfléchissa
 
 # TP4 : Ethique
 
+## Qu’est-ce qu’un “Logiciel Libre” ?
+
+Tout d’abord, un logiciel libre ne signifie pas « entrée libre » dans le sens du prix, mais fait plutôt référence à la liberté d’expression. 
+
+Un programme est un logiciel libre si les utilisateurs ont ces quatre types de liberté :
+-	Liberté 0 : exécuter le programme, pour tous les usages
+-	Liberté 1 : étudier le fonctionnement du programme et l’adapter à ses besoins
+-	Liberté 2 : redistribuer des copies (gratuites ou payantes) 
+-	Liberté 3 : accès au code source, possibilité d’améliorer le programme et la liberté de publier ou non les modifications (sans être obligé de prévenir qui que ce soit où de payer pour avoir une permission) 
+
+Dans ces libertés, il est question de l’utilisateur et pas du développeur : ainsi l’utilisateur peut utiliser un programme comme bon lui semble, et partager une copie à un autre utilisateur qui pourra lui aussi l’exécuter à sa préférence sans contraintes ni conditions.
+
+La seule ‘contrainte’ demandée lorsqu’on redistribue une copie, il faut inclure le code source à la fois pour la version modifiée et non modifiée du programme, ainsi que sa forme binaire ou exécutable. Le public doit avoir la liberté, lui aussi, de redistribuer ces formes s’ils le peuvent. 
+
+Certains types de règles sur la distribution du logiciel libre sont acceptables, tant qu’elles n’entrent pas en conflit avec les libertés fondamentales (ex : le copyleft, qui protège ces libertés fondamentales).
+
+Par exemple, un logiciel qualifié non-libre est un programme dans lequel le développeur possède le droit de révoquer votre licence sans que vous n’ayez fait quoi que ce soit de mal. 
+
+Dire qu’une licence de logiciel est libre ou non fait l’objet d’une réflexion intense au niveau de l’acceptable et du non acceptable sur les restrictions de la licence. Si celles-ci portent atteinte à la liberté d’utilisation/modification/distribution et qu’elles ne sont pas légitimes, la licence sera qualifiée de non-libre. 
+
+
 
 
 
