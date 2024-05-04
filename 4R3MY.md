@@ -105,9 +105,10 @@ Dire qu’une licence de logiciel est libre ou non fait l’objet d’une réfle
 
 # TP5 : Pandoc
 
-FOSDEM : 
-Ethique : 
 
+
+Conversion Markdown vers PDF pour l'article FOSDEM (TP3) : [FOSDEM.pdf](https://github.com/LoLibres/.github/files/15210171/FOSDEM.pdf)
+Conversion Markdown vers DOCX pour l'article Ethique (TP4) : [Ethique.docx](https://github.com/LoLibres/.github/files/15210173/Ethique.docx)
 
 
 
