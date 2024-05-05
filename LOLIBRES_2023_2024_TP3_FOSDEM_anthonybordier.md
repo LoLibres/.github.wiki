@@ -41,3 +41,6 @@ This document discusses the new monitoring and profiling API introduced in Pytho
 ### Conclusion
 
 Python 3.12's monitoring API significantly enhances debugging capabilities, making it faster and more effective, especially in multi-threaded applications. It represents a substantial leap forward in Python's ability to provide robust tools for developers.
+
+
+[fosdem.pdf](https://github.com/LoLibres/.github/files/15214001/fosdem.pdf)
