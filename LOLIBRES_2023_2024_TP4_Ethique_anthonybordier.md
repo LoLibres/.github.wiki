@@ -30,3 +30,4 @@ Le concept de logiciel libre n'est pas anti-commercial. Le développement commer
 
 L'essence du logiciel libre réside dans la liberté de l'utilisateur, et non dans le coût. Il soutient une communauté de collaboration et d'innovation, rendant les avancées technologiques et culturelles librement accessibles à tous.
 
+[ethique.pdf](https://github.com/LoLibres/.github/files/15214003/ethique.pdf)
