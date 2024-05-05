@@ -41,20 +41,3 @@ This document discusses the new monitoring and profiling API introduced in Pytho
 ### Conclusion
 
 Python 3.12's monitoring API significantly enhances debugging capabilities, making it faster and more effective, especially in multi-threaded applications. It represents a substantial leap forward in Python's ability to provide robust tools for developers.
-
-Text attributes _italic_, **bold**, `monospace`.
-
-Horizontal rule:
-
----
-
-### Links and More
-
-A [link](http://example.com).
-
-> Markdown uses email-style  
-> characters for blockquoting.  
->
-> Multiple paragraphs need to be prepended individually.
-
-**Note:** For more technical details and updates, refer to Johannes Bechberger's posts on [mostlynerdless.de](http://mostlynerdless.de) and related discussions on GitHub issues linked within the document.
